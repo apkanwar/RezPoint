@@ -12,8 +12,14 @@ module.exports = {
       colors: {
         'custom-black': '#252525',
         'midnight-black': '#1B1C1E',
-        'artic-blue': '#F0F8FF'
-      }
+        'artic-blue': '#F0F8FF',
+        'eazy-main': '#0099FF'
+      },
+      fontFamily: {
+        'headings': ['Rubik', 'sans-serif'],
+        'dText': ['Montserrat', 'sans-serif'],
+        'numbers' : ['Inter', 'sans-serif']
+      },
     }
   },
   plugins: [],
