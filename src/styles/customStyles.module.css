@@ -1,0 +1,12 @@
+.logoSpin {
+    margin: auto;
+    animation: rotate 5s infinite linear;
+}
+@keyframes rotate {
+    from {
+        transform: rotateY(0deg);
+    }
+    to {
+        transform: rotateY(360deg);
+    }
+}

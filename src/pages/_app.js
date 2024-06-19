@@ -19,7 +19,6 @@ export default function App({ Component, pageProps }) {
 
   return (
     <main>
-      <Navbar />
       <Component {...pageProps} />
       <div className="p-1 w-8 h-8 fixed bottom-3 right-3 rounded bg-zinc-300 hover:bg-zinc-400 transition ease-in duration-200">
         <DarkModeSwitch
