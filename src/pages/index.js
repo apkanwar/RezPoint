@@ -1,11 +1,13 @@
 import LandingPage from "@/components/landing";
-import Navbar from "@/components/navbar";
-
+import Head from "next/head";
 
 export default function Home() {
   return (
     <>
-      {/* <Navbar /> */}
+      <Head>
+        <title>RezPoint UI</title>
+      </Head>
+
       <LandingPage />
     </>
   )
