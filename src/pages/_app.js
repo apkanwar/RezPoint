@@ -19,7 +19,7 @@ export default function App({ Component, pageProps }) {
   return (
     <main>
       <Component {...pageProps} />
-      <div className="p-1 w-8 h-8 fixed bottom-3 right-3 rounded bg-zinc-300 hover:bg-zinc-400 dark:bg-eazy-main dark:hover:bg-zinc-400 transition ease-in duration-200">
+      <div className="p-1 w-8 h-8 fixed bottom-3 right-3 rounded bg-gray-300 hover:bg-gray-400 dark:bg-eazy-main-100 dark:hover:bg-gray-400 transition ease-in duration-200">
         <DarkModeSwitch
           className='w-6 h-6'
           checked={isDarkMode}

@@ -1,12 +1,15 @@
-.logoSpin {
-    margin: auto;
-    animation: rotate 5s infinite linear;
+.lineClampText {
+    font-family: Montserrat;
+    overflow: hidden;
+    display: -webkit-box;
+    -webkit-box-orient: vertical;
+    -webkit-line-clamp: 6;
 }
-@keyframes rotate {
-    from {
-        transform: rotateY(0deg);
-    }
-    to {
-        transform: rotateY(360deg);
-    }
+
+.labels {
+    display: block;
+    font-size: 14px;
+    font-family: Montserrat;
+    line-height: 24px;
+    color: rgb(17 24 39);
 }

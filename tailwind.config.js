@@ -1,5 +1,8 @@
 /** @type {import('tailwindcss').Config} */
-module.exports = {
+const withMT = require("@material-tailwind/react/utils/withMT");
+
+
+module.exports = withMT({
   darkMode: 'class',
 
   content: [
@@ -14,15 +17,23 @@ module.exports = {
         'midnight-black': '#1B1C1E',
         'grey-black': '#545454',
         'artic-blue': '#F0F8FF',
-        'eazy-main': '#0099FF'
+        'eazy-main': {
+          25: '#00c1ff80',
+          50: '#00c1ff80',
+          75: '#00c1ffbf',
+          90: '#00c1ffe6',
+          100: '#0099FF',
+        },
       },
       fontFamily: {
         'headings': ['Rubik', 'sans-serif'],
         'dText': ['Montserrat', 'sans-serif'],
         'numbers' : ['Inter', 'sans-serif'],
-        'main' : ['League Spartan', 'sans-serif']
+        'main' : ['League Spartan', 'sans-serif'],
+        'main': ['League Spartan', 'sans-serif'],
+        'jSans': ['Noto Sans', 'sans-serif']
       },
     }
   },
   plugins: [],
-}
+})

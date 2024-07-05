@@ -26,7 +26,7 @@ export default function LandingPage() {
             <div className="flex flex-col gap-4 my-28 mx-14 overflow-y-scroll text-center">
                 {modules.map((link) => (
                     <Link key={link.name} href={link.link} className="min-w-0 flex-grow-0">
-                        <div className="py-8 px-32 rounded-lg bg-grey-black dark:bg-white dark:hover:bg-gray-300 hover:bg-eazy-main/75 hover:border-grey-black border-[6px] dark:hover:border-eazy-main border-eazy-main">
+                        <div className="py-8 px-32 rounded-lg bg-grey-black dark:bg-white dark:hover:bg-gray-300 hover:bg-eazy-main-75 hover:border-grey-black border-[6px] dark:hover:border-eazy-main-100 border-eazy-main-100">
                             <h2 className="text-lg font-headings font-semibold text-white dark:text-custom-black">{link.name}</h2>
                         </div>
                     </Link>
