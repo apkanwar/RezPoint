@@ -15,17 +15,17 @@ export default function RoundedNavbar() {
                     </div>
 
                     <div className="flex lg:hidden">
-                        <a href="/resume" className='xl:hidden mx-4 my-0 p-2 hover:bg-gray-300 rounded-full'>
+                        <Link href={"/"} className='xl:hidden mx-4 my-0 p-2 hover:bg-gray-300 rounded-full'>
                             <ResumeIcon fontSize='large' />
-                        </a>
+                        </Link>
                     </div>
 
                     {/* Right Icons */}
                     <Popover.Group className="hidden lg:flex lg:gap-x-14 font-semibold leading-6 text-lg">
                         <div className="relative transition-none">
-                            <a href="/" >
+                            <Link href={"/"} >
                                 About
-                            </a>
+                            </Link>
                         </div>
                         <div className="relative transition-none">
                             <Link href={"/"}>
@@ -33,9 +33,9 @@ export default function RoundedNavbar() {
                             </Link>
                         </div>
                         <div className="relative transition-none">
-                            <a href={"/"}>
+                            <Link href={"/"}>
                                 Contact
-                            </a>
+                            </Link>
                         </div>
                     </Popover.Group>
                 </nav>
