@@ -23,7 +23,7 @@ export default function ImageViewer(props) {
     };
 
     return (
-        <div className='flex w-[45%]'>
+        <div className='flex m-8 xl:m-0 xl:w-[45%]'>
             <Carousel className='rounded-2xl relative h-fit'
                 navigation={({ setActiveIndex, activeIndex, length }) => (
                     <div className="absolute bottom-6 left-2/4 z-50 flex -translate-x-2/4 gap-2 bg-artic-blue py-2 px-3 rounded-full">

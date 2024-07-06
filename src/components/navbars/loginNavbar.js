@@ -2,6 +2,7 @@ import { useState } from 'react'
 import { Dialog, Popover } from '@headlessui/react'
 import { Bars3Icon, XMarkIcon } from '@heroicons/react/24/outline'
 import Link from 'next/link'
+import Image from 'next/image'
 
 export default function LoginNavbar() {
   const [mobileMenuOpen, setMobileMenuOpen] = useState(false)
@@ -12,7 +13,7 @@ export default function LoginNavbar() {
         {/* Logo */}
         <div className="flex lg:flex-1">
           <Link href={"/navbar"} className="-m-1.5 p-1.5">
-            <img className="h-8 w-auto" src="https://tailwindui.com/img/logos/mark.svg?color=indigo&shade=600" alt="" />
+            <Image width={32} height={32} src="/logo.png" alt="" />
           </Link>
         </div>
 
@@ -29,16 +30,16 @@ export default function LoginNavbar() {
 
         {/* Middle Icons */}
         <Popover.Group className="hidden lg:flex lg:gap-x-12 font-semibold leading-6">
-          <Link href={"/"}>
+          <Link href={"#"}>
             Products
           </Link>
-          <Link href={"/"}>
+          <Link href={"#"}>
             Features
           </Link>
-          <Link href={"/"}>
+          <Link href={"#"}>
             Marketplace
           </Link>
-          <Link href={"/"}>
+          <Link href={"#"}>
             Company
           </Link>
         </Popover.Group>
@@ -67,11 +68,7 @@ export default function LoginNavbar() {
           <div className="flex items-center justify-between">
             {/* Logo */}
             <Link href="#">
-              <img
-                className="h-8 w-auto"
-                src="https://tailwindui.com/img/logos/mark.svg?color=indigo&shade=600"
-                alt=""
-              />
+              <Image width={32} height={32} src="/logo.png" alt="" />
             </Link>
             <button
               type="button"

@@ -1,5 +1,6 @@
 import { Popover } from '@headlessui/react'
 import ResumeIcon from '@mui/icons-material/AssignmentInd';
+import Image from 'next/image';
 import Link from 'next/link'
 
 export default function RoundedNavbar() {
@@ -9,8 +10,8 @@ export default function RoundedNavbar() {
                 <nav className="mx-auto flex max-w-7xl items-center justify-between p-4 lg:px-8">
                     {/* Logo */}
                     <div className="flex lg:flex-1">
-                        <Link href={"/"}>
-                            <img className="h-8 w-auto" src="https://tailwindui.com/img/logos/mark.svg?color=indigo&shade=600" alt="Logo" />
+                        <Link href={"#top"}>
+                            <Image width={32} height={32} src="/logo.png" alt="" />
                         </Link>
                     </div>
 
@@ -23,17 +24,17 @@ export default function RoundedNavbar() {
                     {/* Right Icons */}
                     <Popover.Group className="hidden lg:flex lg:gap-x-14 font-semibold leading-6 text-lg">
                         <div className="relative transition-none">
-                            <Link href={"/"} >
+                            <Link href={"#about"} >
                                 About
                             </Link>
                         </div>
                         <div className="relative transition-none">
-                            <Link href={"/"}>
+                            <Link href={"#"}>
                                 Resume
                             </Link>
                         </div>
                         <div className="relative transition-none">
-                            <Link href={"/"}>
+                            <Link href={"#contact"}>
                                 Contact
                             </Link>
                         </div>

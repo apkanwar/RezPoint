@@ -49,7 +49,7 @@ export default function InformationSteps(props) {
     };
 
     return (
-        <section className="max-w-[50%] w-full">
+        <section className="m-8 xl:m-0 xl:max-w-[50%] xl:w-full ">
             <div className="border-4 bg-red-50 rounded-2xl border-eazy-main-100 outline-none" ref={componentRef} tabIndex={0} >
                 {data.map((step) =>
                     step.id === stepCount ? (
@@ -60,7 +60,7 @@ export default function InformationSteps(props) {
                             <div className="m-auto my-4 min-h-[250px] max-h-[250px] justify-center flex">
                                 <Image src={step.image} alt={`Step ${step.stepCount} Image`} width={200} height={250} />
                             </div>
-                            <div className="text-xl font-dText text-justify mx-12 my-8 min-h-[125px] max-h-[125px]">
+                            <div className="text-xl font-dText text-start xl:mx-12 xl:my-8 min-h-[125px] xl:max-h-[125px]">
                                 {step.info}
                             </div>
                             <div className="flex flex-row justify-between mx-4 mt-12 pb-4">

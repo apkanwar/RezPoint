@@ -14,7 +14,7 @@ export default function SlidersPage() {
 
             <Carousel api={'/api/reviews'} />
             <RatingsCarousel api={'/api/reviews'} />
-            <div className="flex flex-row max-w-7xl mx-auto justify-between my-4">
+            <div className="flex flex-col xl:flex-row xl:max-w-7xl mx-auto justify-between my-4">
                 <ImageViewer api={'/api/imageData'} />
                 <InformationSteps api={'/api/cardData'} />
             </div>
