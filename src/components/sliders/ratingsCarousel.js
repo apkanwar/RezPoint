@@ -25,7 +25,6 @@ export default function RatingsCarousel(props) {
                 sum += data[x].Rating;
             }
             setOverallRating(sum / data.length);
-            console.log('Fetched Data!');
         } catch (error) {
             console.error('Error Fetching Data:', error);
         }

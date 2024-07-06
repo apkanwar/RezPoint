@@ -21,7 +21,6 @@ export default function Carousel(props) {
             }
             const { data } = await response.json();
             setData(data);
-            console.log('Fetched Data!');
         } catch (error) {
             console.error('Error Fetching Data:', error);
         }
