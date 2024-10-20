@@ -47,7 +47,7 @@ export default function DetailedFooter() {
                         </div>
                         <div className="flex flex-col text-gray-500 gap-4 dark:text-white">
                             <div>(XXX) 456-7890</div>
-                            <a href="/">Email Us</a>
+                            <Link href="/">Email Us</Link>
                         </div>
                     </div>
                 </div>
