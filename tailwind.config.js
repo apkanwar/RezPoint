@@ -4,7 +4,14 @@ const withMT = require("@material-tailwind/react/utils/withMT");
 
 module.exports = withMT({
   darkMode: 'class',
-
+  safelist: [
+    'grid-cols-1',
+    'grid-cols-2',
+    'grid-cols-3',
+    'grid-cols-4',
+    'grid-cols-5',
+    'grid-cols-6',
+  ],
   content: [
     './src/pages/**/*.{js,ts,jsx,tsx,mdx}',
     './src/components/**/*.{js,ts,jsx,tsx,mdx}',
