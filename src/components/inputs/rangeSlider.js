@@ -1,4 +1,4 @@
-import React, { useState } from 'react';
+import { useState } from 'react';
 
 const RangeSlider = ({ min, max, step, def, onRangeChange }) => {
     const [checkboxRange, setCheckboxRange] = useState(def);
@@ -27,7 +27,7 @@ const RangeSlider = ({ min, max, step, def, onRangeChange }) => {
     };
 
     return (
-        <div class="relative">
+        <div className="relative">
             <style jsx>{`
                 input[type='range']::-webkit-slider-thumb {
                     width: 20px;
@@ -40,7 +40,7 @@ const RangeSlider = ({ min, max, step, def, onRangeChange }) => {
             `} </style>
 
             
-            <label for="labels-range-input" class="sr-only">Labels range</label>
+            <label htmlFor="labels-range-input" className="sr-only">Labels range</label>
             <input
                 id="labels-range-input"
                 type="range"

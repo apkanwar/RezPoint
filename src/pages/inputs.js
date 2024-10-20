@@ -86,7 +86,7 @@ export default function NavbarPage() {
                 </div>
             </div>
 
-            <div class="bg-white p-8 rounded-lg flex flex-col gap-8">
+            <div className="bg-white p-8 rounded-lg flex flex-col gap-8">
                 <div className="grid grid-cols-subgrid gap-4 md:col-span-3">
                     <h1 className="text-3xl font-bold font-dText">Checkboxes</h1>
                 </div>
