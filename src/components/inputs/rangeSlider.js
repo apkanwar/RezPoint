@@ -14,7 +14,7 @@ const RangeSlider = ({ min, max, step, def, onRangeChange }) => {
     const generateLabels = () => {
         const labels = [];
         for (let i = min; i <= max; i++) {
-            const position = ((i - min) / (max - min)) * 100 + '%'; // Calculate position
+            const position = ((i - min) / (max - min)) * 100 + '%';
 
             labels.push(
                 <span
@@ -22,7 +22,7 @@ const RangeSlider = ({ min, max, step, def, onRangeChange }) => {
                     className="font-main font-bold text-[#2d2d2d] absolute -bottom-6"
                     style={{
                         left: position,
-                        transform: i === min || i === max ? 'none' : 'translateX(-50%)', // Offset the middle labels
+                        transform: i === min || i === max ? 'none' : 'translateX(-50%)'
                     }}
                 >
                     {i}

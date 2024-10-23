@@ -2,16 +2,40 @@ import { useEffect, useRef, useState } from "react"
 import Image from 'next/image'
 import { ArrowLeftCircleIcon, ArrowRightCircleIcon } from "@heroicons/react/24/outline";
 
-export default function InformationSteps(props) {
+export default function InformationSteps() {
+    const data = [
+        {
+            id: 1,
+            title: 'Step 1',
+            image: '/Stag.svg',
+            info: 'A deer or true deer is a hoofed ruminant ungulate of the family Cervidae. It is divided into subfamilies Cervinae and Capreolinae.',
+            prevStep: 3,
+            nextStep: 2
+        },
+        {
+            id: 2,
+            title: 'Step 2',
+            image: '/Bear.svg',
+            info: 'Bears are carnivoran mammals of the family Ursidae. They are classified as caniforms, or doglike carnivorans. Although only eight species of bears are extant, they are widespread throughout most of the Northern Hemisphere.',
+            prevStep: 1,
+            nextStep: 3
+        },
+        {
+            id: 3,
+            title: 'Step 3',
+            image: '/Rabbit.svg',
+            info: "Rabbits are small mammals in the family Leporidae, which is in the order Lagomorpha. The European rabbit, Oryctolagus cuniculus is the ancestor of the world's hundreds of breeds of domestic rabbit.",
+            prevStep: 2,
+            nextStep: 1,
+        }
+    ]
     const [stepCount, setStepCount] = useState(1);
-    const [data, setData] = useState([]);
     const componentRef = useRef(null);
     const changeStepCount = async (value) => {
         setStepCount(value)
     }
 
     useEffect(() => {
-        fetchData();
         const handleKeyDown = async (event) => {
             if (document.activeElement === componentRef.current) {
                 if (event.key === 'ArrowRight') {
@@ -34,19 +58,6 @@ export default function InformationSteps(props) {
             window.removeEventListener('keydown', handleKeyDown);
         };
     }, [data, stepCount]);
-
-    const fetchData = async () => {
-        try {
-            const response = await fetch(props.api);
-            if (!response.ok) {
-                throw new Error('Failed to Fetch Data');
-            }
-            const { data } = await response.json();
-            setData(data);
-        } catch (error) {
-            console.error('Error Fetching Data:', error);
-        }
-    };
 
     return (
         <section className="m-8 xl:m-0 xl:max-w-[50%] xl:w-full ">

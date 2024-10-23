@@ -1,5 +1,4 @@
 
-
 const CheckboxInput = ({ inputs, title, size }) => {
     return (
         <div className="flex flex-col gap-1 items-start">

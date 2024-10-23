@@ -1,0 +1,98 @@
+/* Slider */
+.arrow {
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    background-color: #D9D9D9;
+    border-radius: 100px;
+    font-size: 32px;
+    transition-duration: 75ms;
+    cursor: pointer;
+    padding: 10px;
+}
+
+.carouselSection {
+    display: flex;
+    align-items: center;
+    gap: 30px;
+    overflow-x: scroll;   
+}
+
+.slide {
+    display: flex;
+    flex-direction: column;
+    flex-shrink: 0;
+    position: relative;
+    overflow: hidden;
+    border-radius: 16px;
+}
+
+.propertyImage {
+    object-fit: cover;
+    width: 300px;
+    height: 175px;
+}
+
+.propertyStatus {
+    flex-grow: 1;
+    padding: 12px;
+    background-color: #212227;
+    color: #FFFFFF;
+    font-family: Montserrat;
+    font-size: 16px;
+    font-weight: 500;
+    text-align: center;
+}
+
+.propertyDetails {
+    display: flex;
+    flex-direction: column;
+    padding: 8px 10px;
+    background-color: #FFFFFF;
+    gap: 10px;
+}
+
+.propertyName {
+    margin: 0;
+    font-family: Rubik;
+    font-size: 20px;
+    font-weight: 500;
+    color: #212227;
+}
+
+.propertyLocation {
+    margin-bottom: 10px;
+    font-family: Rubik;
+    font-size: 16px;
+    font-weight: 500;
+    color: #212227;
+    opacity: 0.4;
+}
+
+.detail {
+    display: flex;
+    justify-content: space-between;
+    margin: 0;
+    font-family: Montserrat;
+    font-size: 14px;
+    font-weight: 400;
+    color: #212227;
+}
+
+.line {
+    visibility: hidden;
+}
+
+.propertyType {
+    position: absolute;
+    padding: 4px 20px;
+    background-color: #1ABC47;
+    border-radius: 16px;
+    color: #FFFFFF;
+    text-align: center;
+    top: 8px;
+    right: 8px;
+    font-family: Montserrat;
+    font-size: 16px;
+    font-weight: 500;
+}

@@ -5,6 +5,7 @@ import TextArea from "@/components/inputs/textarea";
 import CheckboxInput from "@/components/inputs/checkbox";
 import RangeSlider from "@/components/inputs/rangeSlider";
 import { useState } from "react";
+import Inputs_Select from "@/components/inputs/select";
 
 const ShortInputs = [
     { name: 'firstName', type: 'text', placeholder: 'First Name', required: 'Please Enter your First Name' },
@@ -94,6 +95,18 @@ export default function NavbarPage() {
                 <div className="grid grid-cols gap-4">
                     <CheckboxInput inputs={Checkboxes} title="Use the Range Silder Above" size={sliderValue} />
                 </div>
+            </div>
+
+            <div className="bg-white p-8 rounded-lg flex flex-col gap-8">
+                <div className="grid grid-cols-subgrid gap-4 md:col-span-3">
+                    <h1 className="text-3xl font-bold font-dText">Other</h1>
+                </div>
+                <Inputs_Select id={"paymentFrequency"} label={"Payment Frequency"}
+                    content={[{ name: 'Weekly', value: 52 },
+                    { name: 'Bi-Weekly', value: 26 },
+                    { name: 'Semi-Monthly', value: 24 },
+                    { name: 'Monthly', value: 12 }]}
+                />
             </div>
 
             <div className="fixed bottom-5 left-5">

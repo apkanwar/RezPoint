@@ -1,7 +1,7 @@
 import { Fragment, useState } from 'react'
 import { Listbox, Transition } from '@headlessui/react'
 import { CheckIcon, ChevronUpDownIcon } from '@heroicons/react/20/solid'
-import styles from '@/styles/customText.module.css'
+import styles from '@/styles/customStyles.module.css'
 
 export default function Inputs_Select(props) {
     const [selected, setSelected] = useState(props.content[0])
@@ -14,9 +14,9 @@ export default function Inputs_Select(props) {
             <input readOnly className='hidden' name={props.id} id={props.id} value={selected.value} />
 
             <Listbox value={selected} onChange={setSelected}>
-                <div className="relative z-10">
+                <div className="relative">
 
-                    <Listbox.Button className={`relative cursor-default ring-1 ring-inset ring-gray-300 rounded-lg bg-white py-2 pl-3 pr-10 text-left focus:ring-2 focus:ring-inset focus:ring-indigo-600 sm:text-sm w-48`}>
+                    <Listbox.Button className={`relative cursor-default ring-1 ring-inset ring-gray-300 rounded-lg bg-gray-200 py-2 pl-3 pr-10 text-left focus:ring-2 focus:ring-inset focus:ring-indigo-600 sm:text-sm w-48`}>
                         <span className="block truncate">{selected.name}</span>
                         <span className="pointer-events-none absolute inset-y-0 right-0 flex items-center pr-2">
                             <ChevronUpDownIcon
@@ -32,7 +32,7 @@ export default function Inputs_Select(props) {
                         leaveFrom="opacity-100"
                         leaveTo="opacity-0"
                     >
-                        <Listbox.Options className={"absolute w-48 mt-1 max-h-60 overflow-auto rounded-md bg-white text-base shadow-lg ring-1 ring-black/5 focus:outline-none sm:text-sm w-" + props.spacing}>
+                        <Listbox.Options className={"z-10 absolute w-48 mt-1 max-h-60 overflow-auto rounded-md bg-white text-base shadow-lg ring-1 ring-black/5 focus:outline-none sm:text-sm w-" + props.spacing}>
                             {props.content.map((person, personIdx) => (
                                 <Listbox.Option
                                     key={personIdx}
