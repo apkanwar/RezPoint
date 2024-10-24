@@ -12,7 +12,8 @@ module.exports = withMT({
     'grid-cols-5',
     'grid-cols-6',
     'bg-plum',
-    'bg-eazy-main-100'
+    'border-plum',
+    'hover:text-plum'
   ],
   content: [
     './src/pages/**/*.{js,ts,jsx,tsx,mdx}',
@@ -38,8 +39,8 @@ module.exports = withMT({
       fontFamily: {
         'headings': ['Rubik', 'sans-serif'],
         'dText': ['Montserrat', 'sans-serif'],
-        'numbers' : ['Inter', 'sans-serif'],
-        'main' : ['League Spartan', 'sans-serif'],
+        'numbers': ['Inter', 'sans-serif'],
+        'main': ['League Spartan', 'sans-serif'],
         'main': ['League Spartan', 'sans-serif'],
         'jSans': ['Noto Sans', 'sans-serif']
       },
