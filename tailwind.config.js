@@ -11,6 +11,8 @@ module.exports = withMT({
     'grid-cols-4',
     'grid-cols-5',
     'grid-cols-6',
+    'bg-plum',
+    'bg-eazy-main-100'
   ],
   content: [
     './src/pages/**/*.{js,ts,jsx,tsx,mdx}',
