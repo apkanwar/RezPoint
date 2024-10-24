@@ -33,7 +33,7 @@ const Checkboxes = [
 ];
 
 
-export default function NavbarPage() {
+export default function InputsPage() {
     const [sliderValue, setSliderValue] = useState(4);
 
     const handleRangeChange = (value) => {
@@ -102,9 +102,8 @@ export default function NavbarPage() {
                     <h1 className="text-3xl font-bold font-dText">Other</h1>
                 </div>
                 <Inputs_Select id={"paymentFrequency"} label={"Payment Frequency"}
-                    content={[{ name: 'Weekly', value: 52 },
-                    { name: 'Bi-Weekly', value: 26 },
-                    { name: 'Semi-Monthly', value: 24 },
+                    content={[{ name: 'Daily', value: 365 },
+                    { name: 'Weekly', value: 52 },
                     { name: 'Monthly', value: 12 }]}
                 />
             </div>
