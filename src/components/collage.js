@@ -22,14 +22,6 @@ export default function Collage() {
             'Google Firestore',
             'Google Storage'
         ]
-    }, {
-        id: 3,
-        title: 'KDK Portfolio',
-        link: 'https://www.kdkanwar.com/',
-        desc: 'A personal portfolio that allows clients to learn more about KD Kanwar and get in touch with him to discuss their home purchasing needs.',
-        framework: [
-            'NextJS'
-        ]
     }]
     const [dataLeft, setDataL] = useState([]);
     const [dataRight, setDataR] = useState([]);
