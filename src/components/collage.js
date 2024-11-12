@@ -10,7 +10,7 @@ export default function Collage() {
         desc: 'A service allowing users to purchase to boosts and other services.',
         framework: [
             'NextJS',
-            'Sellix API'
+            'Billgang API'
         ]
     }, {
         id: 2,
