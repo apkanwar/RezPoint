@@ -28,7 +28,7 @@ module.exports = withMT({
         'grey-black': '#545454',
         'artic-blue': '#F0F8FF',
         'eazy-main': {
-          25: '#00c1ff80',
+          25: '#00c1ff40',
           50: '#00c1ff80',
           75: '#00c1ffbf',
           90: '#00c1ffe6',
@@ -42,7 +42,8 @@ module.exports = withMT({
         'numbers': ['Inter', 'sans-serif'],
         'main': ['League Spartan', 'sans-serif'],
         'main': ['League Spartan', 'sans-serif'],
-        'jSans': ['Noto Sans', 'sans-serif']
+        'jSans': ['Noto Sans', 'sans-serif'],
+        'cursive': ['Courgette', 'cursive']
       },
     }
   },
