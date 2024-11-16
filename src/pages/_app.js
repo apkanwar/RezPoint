@@ -4,17 +4,17 @@ import { DarkModeSwitch } from 'react-toggle-dark-mode';
 import useColorMode from '@/hooks/useColorMode';
 
 export default function App({ Component, pageProps }) {
-  const [isDarkMode, setDarkMode] = useState(false);
-  const [colorMode, setColorMode] = useColorMode();
+  // const [isDarkMode, setDarkMode] = useState(false);
+  // const [colorMode, setColorMode] = useColorMode();
 
   // const toggleDarkMode = (checked) => {
   //   setDarkMode(checked);
   //   setColorMode(colorMode === 'light' ? 'dark' : 'light');
   // };
 
-  useEffect(() => {
-    setDarkMode(colorMode === 'light' ? false : true);
-  }, [isDarkMode]);
+  // useEffect(() => {
+  //   setDarkMode(colorMode === 'light' ? false : true);
+  // }, [isDarkMode]);
 
   return (
     <main>
