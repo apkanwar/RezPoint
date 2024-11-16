@@ -14,7 +14,7 @@ const ButtonRow = ({ buttons, title }) => {
 
     return (
         <div className="flex flex-col gap-12 items-center justify-center m-4 lg:mt-8 lg:mb-16">
-            <h2 className="text-5xl font-bold font-cursive dark:text-white text-center">
+            <h2 className="text-5xl font-bold font-dText dark:text-white text-center">
                 {title}
             </h2>
             <div className="flex flex-row gap-8 flex-wrap">
