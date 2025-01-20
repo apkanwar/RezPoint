@@ -1,4 +1,8 @@
 import styles from "@/styles/imageShine.module.css";
+import RezPointBannerLight from '../../public/banner-light.png';
+import RezPointBannerDark from '../../public/banner-dark.png';
+import Image from "next/image";
+
 
 export default function BigLogo() {
     const content = [{
@@ -26,10 +30,10 @@ export default function BigLogo() {
     return (
         <div className="flex max-w-7xl mx-auto pt-24 pb-8">
             <div className={`dark:hidden mx-auto xl:m-auto ${styles.shine}`}>
-                <img className="max-w-sm xl:max-w-3xl" src="rezpointLogo-dark.png" alt="RezPoint Logo" />
+                <Image className="max-w-sm xl:max-w-3xl" src={RezPointBannerDark} alt="RezPoint Banner Dark" priority={true} />
             </div>
             <div className="hidden dark:block mx-auto xl:m-auto">
-                <img className="max-w-sm xl:max-w-3xl" src="rezpointLogo-light.png" alt="RezPoint Logo" />
+                <Image className="max-w-sm xl:max-w-3xl" src={RezPointBannerLight} alt="RezPoint Banner Light" priority={true} />
             </div>
         </div>
     )

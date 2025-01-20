@@ -1,8 +1,8 @@
 import BigLogo from "@/components/bigLogo";
 import DetailedButtonRow from "@/components/buttons/buttonedButtonRow";
 import ButtonRow from "@/components/buttons/buttonRow";
-import Head from "next/head";
 import FAB from "@/components/fab";
+import { NextSeo } from 'next-seo'
 
 export default function Home() {
   const UIComponents = [{
@@ -66,11 +66,31 @@ export default function Home() {
 
   return (
     <>
-      <Head>
-        <title>RezPoint UI</title>
-      </Head>
+      <NextSeo
+        title="RezPoint UI | Toronto's Premier Solo UI and UX Developer"
+        description='Offering to build you the website you need for your small business and offering our range of full stack developement and design services.'
+        canonical='https://www.rezpoint.xyz/'
+        openGraph={{
+          url: 'https://www.rezpoint.xyz/',
+          title:
+            "RezPoint UI | Toronto's Premier Solo UI and UX Developer",
+          description:
+            'Offering to build you the website you need for your small business and offering our range of full stack developement and design services',
+          images: [
+            {
+              url: '/rezpointLogo-light.png',
+              width: 500,
+              height: 500,
+              alt: 'RezPoint Banner Light',
+              type: 'image/png'
+            }
+          ],
+          siteName: 'RezPoint UI'
+        }}
+      />
+
       <FAB />
-      
+
       <div className="w-full min-h-screen bg-gradient-to-b from-white from-0% via-eazy-main-25 via-50% to-white to-100% dark:bg-none">
         <BigLogo />
         <div className="flex flex-col gap-12">

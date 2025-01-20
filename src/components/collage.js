@@ -10,7 +10,7 @@ export default function Collage() {
         desc: 'A service allowing users to purchase to boosts and other services.',
         framework: [
             'NextJS',
-            'Billgang API'
+            'Sellix API'
         ]
     }, {
         id: 2,
@@ -21,6 +21,15 @@ export default function Collage() {
             'NextJS',
             'Google Firestore',
             'Google Storage'
+        ]
+    }, {
+        id: 3,
+        title: 'CADMEN Clinic',
+        link: 'https://www.cadmenclinic.ca/',
+        desc: 'Toronto’s Best Med Spa Experience. Offering Botox, fillers, laser treatments, and personalized skincare in Toronto for enhancing beauty and addressing your various aesthetic needs.',
+        framework: [
+            'NextJS',
+            'Notion API',
         ]
     }]
     const [dataLeft, setDataL] = useState([]);
@@ -42,7 +51,7 @@ export default function Collage() {
     return (
         <section id="projectsCard" className="mx-4 xl:mx-auto py-24">
             <div className="mx-auto max-w-5xl flex flex-col">
-                <div className="py-8 w-full flex justify-center items-center bg-custom-black dark:bg-gray-300 rounded-xl">
+                <div className="py-8 w-full flex justify-center items-center bg-custom-black dark:bg-gray-300 rounded-xl border-4 border-gold">
                     <p className="font-dText font-semibold text-white dark:text-custom-black text-2xl">
                         PROJECTS OVERVIEW
                     </p>
@@ -51,7 +60,7 @@ export default function Collage() {
                 <div className="grid grid-cols-1 xl:grid-cols-2 gap-8 mt-16">
                     <div className="flex flex-col gap-8">
                         {dataLeft.map(({ id, title, desc, link, framework }) => (
-                            <div key={id} value={id} className="flex flex-col gap-4 bg-custom-black rounded-xl p-16 dark:bg-gray-300">
+                            <div key={id} value={id} className="flex flex-col gap-4 bg-custom-black rounded-xl p-16 dark:bg-gray-100 border-4 border-gold">
                                 <h2 className="font-headings text-xl font-semibold text-eazy-main-90">{title}</h2>
                                 <div className="flex flex-row font-headings gap-3 flex-wrap">
                                     {framework.map(fw => {
@@ -60,12 +69,12 @@ export default function Collage() {
                                         )
                                     })}
                                 </div>
-                                <div className="text-lg leading-loose text-white dark:text-custom-black font-dText">
+                                <div className="text-lg leading-loose text-white dark:text-custom-black font-dText font-medium">
                                     {desc}
                                 </div>
                                 <Link href={link} target="_blank">
                                     <div className="flex justify-end items-end">
-                                        <button className="p-3 rounded-full border-4 bg-gray-100 hover:bg-gray-600 hover:border-gray-100 hover:text-eazy-main-100 text-eazy-main-75 transition ease-in duration-200">
+                                        <button className="p-3 rounded-full border-4 border-gold bg-gray-100 hover:bg-gray-600 hover:text-eazy-main-100 text-eazy-main-75 transition ease-in duration-200">
                                             <ArrowForward fontSize="large" />
                                         </button>
                                     </div>
@@ -76,7 +85,7 @@ export default function Collage() {
 
                     <div className="flex flex-col gap-8">
                         {dataRight.map(({ id, title, desc, link, framework }) => (
-                            <div key={id} value={id} className="flex flex-col gap-4 bg-custom-black rounded-xl p-16 dark:bg-gray-300 dark:text-custom-black">
+                            <div key={id} value={id} className="flex flex-col gap-4 bg-custom-black rounded-xl p-16 dark:bg-gray-100 dark:text-custom-black border-4 border-gold">
                                 <h2 className="font-headings text-xl font-semibold text-eazy-main-90">{title}</h2>
                                 <div className="flex flex-row font-headings gap-3 flex-wrap">
                                     {framework.map(fw => {
@@ -85,12 +94,12 @@ export default function Collage() {
                                         )
                                     })}
                                 </div>
-                                <div className="text-lg leading-loose text-white dark:text-custom-black font-dText">
+                                <div className="text-lg leading-loose text-white dark:text-custom-black font-dText font-medium">
                                     {desc}
                                 </div>
                                 <Link href={link} target="_blank">
                                     <div className="flex justify-end items-end">
-                                        <button className="p-3 rounded-full border-4 bg-gray-100 hover:bg-gray-600 hover:border-gray-100 hover:text-eazy-main-100 text-eazy-main-75 transition ease-in duration-200">
+                                        <button className="p-3 rounded-full border-4 border-gold bg-gray-100 hover:bg-gray-600 hover:text-eazy-main-100 text-eazy-main-75 transition ease-in duration-200">
                                             <ArrowForward fontSize="large" />
                                         </button>
                                     </div>

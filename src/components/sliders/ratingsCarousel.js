@@ -1,34 +1,10 @@
-import { useEffect, useState } from "react";
+import { useState } from "react";
 import Marquee from "react-fast-marquee";
 import Image from "next/image";
-
+import { reviews } from '@/docs/reviews'
 
 export default function RatingsCarousel(props) {
-    const [data, setData] = useState([]);
     const [overallRating, setOverallRating] = useState(5);
-
-    useEffect(() => {
-        fetchReviews();
-    }, []);
-
-    const fetchReviews = async () => {
-        try {
-            const response = await fetch(props.api);
-            if (!response.ok) {
-                throw new Error('Failed to Fetch Data');
-            }
-            const { data } = await response.json();
-            setData(data);
-
-            let sum = 0;
-            for (let x = 0; x < data.length; x++) {
-                sum += data[x].Rating;
-            }
-            setOverallRating(sum / data.length);
-        } catch (error) {
-            console.error('Error Fetching Data:', error);
-        }
-    };
 
     var SliderSettings = {
         autoFill: true,
@@ -72,7 +48,7 @@ export default function RatingsCarousel(props) {
                     </h2>
                 </div>
                 <Marquee {...SliderSettings}>
-                    {data.map(({ AuthorName, ProfileImage, Time, Rating }) => (
+                    {reviews.map(({ AuthorName, ProfileImage, Time, Rating }) => (
                         <div key={AuthorName} className="border-2 mx-8 flex flex-col gap-5 bg-white border-bmo-blue rounded-lg p-10 min-w-[20rem] max-w-xs lg:max-w-md lg:min-w-[28rem] max-h-[180px] min-h-[180px]">
                             <div className="flex flex-row items-center gap-4">
                                 <Image src={ProfileImage} alt={'ReviewsImage_' + AuthorName} width={56} height={56} />

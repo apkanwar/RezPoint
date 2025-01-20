@@ -4,7 +4,7 @@ export default function Document() {
   return (
     <Html lang="en">
       <Head>
-        <link rel="Shortcut Icon" href="icon.png" />
+        <link rel="Shortcut Icon" href="roundedIcon.png" />
       </Head>
       <body className="bg-artic-blue dark:bg-custom-black">
         <Main />

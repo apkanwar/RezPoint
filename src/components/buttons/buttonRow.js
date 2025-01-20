@@ -20,7 +20,7 @@ const ButtonRow = ({ buttons, title }) => {
             <div className="flex flex-row gap-8 flex-wrap">
                 {buttons.map(({ id, link, name, color }) => (
                     <Link key={id} href={link} onMouseEnter={() => handleMouseEnter(id)} onMouseLeave={handleMouseLeave}
-                        className="transition-all duration-300 rounded-lg p-3 px-8 border-2 font-medium font-dText"
+                        className="transition-all duration-300 rounded-lg p-3 px-8 border-2 font-medium font-dText dark:!text-white dark:!border-white dark:hover:!bg-gray-700"
                         style={{
                             backgroundColor: hoveredId === id ? color.backgroundHover : color.background,
                             borderColor: color.border,

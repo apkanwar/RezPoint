@@ -1,4 +1,3 @@
-import Head from "next/head";
 import RoundedButton from "@/components/buttons/roundedButton";
 import InputField from "@/components/inputs/htmlInputs";
 import TextArea from "@/components/inputs/textarea";
@@ -6,6 +5,7 @@ import CheckboxInput from "@/components/inputs/checkbox";
 import RangeSlider from "@/components/inputs/rangeSlider";
 import { useState } from "react";
 import Inputs_Select from "@/components/inputs/select";
+import { NextSeo } from "next-seo";
 
 const ShortInputs = [
     { name: 'firstName', type: 'text', placeholder: 'First Name', required: 'Please Enter your First Name' },
@@ -42,9 +42,28 @@ export default function InputsPage() {
 
     return (
         <div className="p-16 flex flex-col gap-10 my-10">
-            <Head>
-                <title>Inputs - RezPoint UI</title>
-            </Head>
+            <NextSeo
+                title="RezPoint UI | Input Designs"
+                description='Check out some of the input designs we can create for you. Custom ones can also be desinged and created to spec.'
+                canonical='https://www.rezpoint.xyz/inputs'
+                openGraph={{
+                    url: 'https://www.rezpoint.xyz/inputs',
+                    title:
+                        "RezPoint UI | Input Designs",
+                    description:
+                        'Check out some of the input designs we can create for you. Custom ones can also be desinged and created to spec.',
+                    images: [
+                        {
+                            url: '/rezpointLogo-light.png',
+                            width: 500,
+                            height: 500,
+                            alt: 'RezPoint Banner Light',
+                            type: 'image/png'
+                        }
+                    ],
+                    siteName: 'RezPoint UI'
+                }}
+            />
 
             <div className="bg-white p-8 rounded-xl grid grid-cols-1 md:grid-cols-3 gap-4">
                 <div className="grid grid-cols-subgrid gap-4 md:col-span-3">

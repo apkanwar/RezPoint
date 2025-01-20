@@ -34,7 +34,8 @@ module.exports = withMT({
           90: '#00c1ffe6',
           100: '#0099FF',
         },
-        'plum': '#8740b2'
+        'plum': '#8740b2',
+        'gold': '#D09D45',
       },
       fontFamily: {
         'headings': ['Rubik', 'sans-serif'],

@@ -1,4 +1,3 @@
-import { useEffect, useState } from 'react';
 import { Carousel, IconButton } from "@material-tailwind/react";
 import Image from 'next/image'
 

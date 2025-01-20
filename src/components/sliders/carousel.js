@@ -1,30 +1,13 @@
-import { useEffect, useState } from "react";
+import { useState } from "react";
 import Marquee from "react-fast-marquee";
 import styles from "@/styles/customStyles.module.css"
 import { PauseCircleIcon, PlayCircleIcon } from '@heroicons/react/24/outline'
 import Image from "next/image";
+import { reviews } from '@/docs/reviews'
 
 
-export default function Carousel(props) {
-    const [data, setData] = useState([]);
+export default function Carousel() {
     const [SliderPlay, setSliderPlay] = useState(true);
-
-    useEffect(() => {
-        fetchReviews();
-    }, []);
-
-    const fetchReviews = async () => {
-        try {
-            const response = await fetch(props.api);
-            if (!response.ok) {
-                throw new Error('Failed to Fetch Data');
-            }
-            const { data } = await response.json();
-            setData(data);
-        } catch (error) {
-            console.error('Error Fetching Data:', error);
-        }
-    };
 
     var SliderSettings = {
         autoFill: true,
@@ -79,7 +62,7 @@ export default function Carousel(props) {
                     <PlayCircleIcon id="playButton" className="hidden" />
                 </div>
                 <Marquee {...SliderSettings}>
-                    {data.map(({ AuthorName, ProfileImage, ReviewContent, Time, Rating }) => (
+                    {reviews.map(({ AuthorName, ProfileImage, ReviewContent, Time, Rating }) => (
                         <div key={AuthorName} className="border-2 mx-8 flex flex-col gap-5 bg-white border-bmo-blue rounded-lg p-10 min-w-[20rem] max-w-xs lg:max-w-md lg:min-w-[28rem] max-h-[300px] min-h-[300px]">
                             <div className="flex flex-row items-center gap-4">
                                 <Image src={ProfileImage} alt={'ReviewsImage_' + AuthorName} width={56} height={56} />
