@@ -57,11 +57,11 @@ export default function FAB() {
                                             </div>
                                         </div>
                                         <div className="mt-6 flex flex-row items-center gap-3">
-                                            <div className="flex flex-col text-custom-black gap-4 dark:text-white">
+                                            <div className="flex flex-col text-custom-black gap-4">
                                                 <Email style={{ fontSize: 28, color: '#FFC000' }} className="mr-2" />
                                                 <Image src={'/discord.svg'} width={'28'} height={'28'} alt='Discord Icon' />
                                             </div>
-                                            <div className="mt-1 flex flex-col text-gray-500 font-semibold gap-4 dark:text-white">
+                                            <div className="mt-1 flex flex-col text-custom-black font-semibold gap-4">
                                                 <a href={""} className='group transition duration-300 w-fit'>
                                                     Email Us
                                                     <span className="block max-w-0 group-hover:max-w-full transition-all duration-500 h-0.5 bg-gray-500"></span>
