@@ -1,12 +1,24 @@
 import Link from "next/link";
 import { useEffect, useState } from "react";
-import { ArrowForward } from "@mui/icons-material";
+import { ArrowForward, Notes } from "@mui/icons-material";
 
 export default function Collage() {
     const projects = [{
         id: 1,
+        title: 'ChoreQuest',
+        link: '/projects',
+        addLink: '/projects/chorequest/privacy-policy',
+        desc: 'ChoresQuest turns everyday chores into a fun adventure for the whole family!\nParents can easily create Daily, Weekly, or One-Time Tasks, assign them to kids, and track progress as they earn rewards for completing their quests.',
+        framework: [
+            'Swift',
+            'Google Firestore',
+            'Google Storage',
+            'Google Auth'
+        ]
+    }, {
+        id: 4,
         title: 'BonzaBoost',
-        link: 'https://www.bonzaboost.cc/',
+        link: 'https://www.bonzaboost.com/',
         desc: 'A service allowing users to purchase to boosts and other services.',
         framework: [
             'NextJS',
@@ -59,51 +71,73 @@ export default function Collage() {
 
                 <div className="grid grid-cols-1 xl:grid-cols-2 gap-8 mt-16">
                     <div className="flex flex-col gap-8">
-                        {dataLeft.map(({ id, title, desc, link, framework }) => (
-                            <div key={id} value={id} className="flex flex-col gap-4 bg-custom-black rounded-xl p-16 dark:bg-gray-100 border-4 border-gold">
-                                <h2 className="font-headings text-xl font-semibold text-eazy-main-90">{title}</h2>
+                        {dataLeft.map(({ id, title, desc, link, framework, addLink }) => (
+                            <div key={id} value={id} className="flex flex-col gap-8 bg-custom-black rounded-xl p-16 dark:bg-gray-100 border-4 border-gold">
+                                <h2 className="font-headings text-3xl text-center font-semibold text-custom-black">{title}</h2>
                                 <div className="flex flex-row font-headings gap-3 flex-wrap">
                                     {framework.map(fw => {
                                         return (
-                                            <h4 key={fw} className="px-3 py-0.5 rounded-full bg-green-200 hover:bg-green-300"> {fw} </h4>
+                                            <h4 key={fw} className="px-3 py-0.5 rounded-full bg-green-200 hover:bg-green-300 font-dText font-medium"> {fw} </h4>
                                         )
                                     })}
                                 </div>
-                                <div className="text-lg leading-loose text-white dark:text-custom-black font-dText font-medium">
+                                <div className="text-lg leading-loose text-white dark:text-custom-black font-dText font-medium whitespace-pre-line">
                                     {desc}
                                 </div>
-                                <Link href={link} target="_blank">
-                                    <div className="flex justify-end items-end">
-                                        <button className="p-3 rounded-full border-4 border-gold bg-gray-100 hover:bg-gray-600 hover:text-eazy-main-100 text-eazy-main-75 transition ease-in duration-200">
-                                            <ArrowForward fontSize="large" />
-                                        </button>
-                                    </div>
-                                </Link>
+                                <div className="flex flex-row gap-4 justify-end">
+                                    {addLink ? (
+                                        <Link href={addLink}>
+                                            <div className="flex justify-end items-end">
+                                                <button className="p-3 rounded-full border-4 border-gold bg-gray-100 hover:bg-gray-600 hover:text-eazy-main-100 text-eazy-main-75 transition ease-in duration-200">
+                                                    <Notes fontSize="large" />
+                                                </button>
+                                            </div>
+                                        </Link>
+                                    ) : null}
+                                    <Link href={link} target="_blank">
+                                        <div className="flex justify-end items-end">
+                                            <button className="p-3 rounded-full border-4 border-gold bg-gray-100 hover:bg-gray-600 hover:text-eazy-main-100 text-eazy-main-75 transition ease-in duration-200">
+                                                <ArrowForward fontSize="large" />
+                                            </button>
+                                        </div>
+                                    </Link>
+                                </div>
                             </div>
                         ))}
                     </div>
 
                     <div className="flex flex-col gap-8">
-                        {dataRight.map(({ id, title, desc, link, framework }) => (
-                            <div key={id} value={id} className="flex flex-col gap-4 bg-custom-black rounded-xl p-16 dark:bg-gray-100 dark:text-custom-black border-4 border-gold">
-                                <h2 className="font-headings text-xl font-semibold text-eazy-main-90">{title}</h2>
+                        {dataRight.map(({ id, title, desc, link, framework, addLink }) => (
+                            <div key={id} value={id} className="flex flex-col gap-8 bg-custom-black rounded-xl p-16 dark:bg-gray-100 dark:text-custom-black border-4 border-gold">
+                                <h2 className="font-headings text-3xl text-center font-semibold text-custom-black">{title}</h2>
                                 <div className="flex flex-row font-headings gap-3 flex-wrap">
                                     {framework.map(fw => {
                                         return (
-                                            <h4 key={fw} className="px-3 py-0.5 rounded-full bg-green-200 hover:bg-green-300"> {fw} </h4>
+                                            <h4 key={fw} className="px-3 py-0.5 rounded-full bg-green-200 hover:bg-green-300 font-dText font-medium"> {fw} </h4>
                                         )
                                     })}
                                 </div>
-                                <div className="text-lg leading-loose text-white dark:text-custom-black font-dText font-medium">
+                                <div className="text-lg leading-loose text-white dark:text-custom-black font-dText font-medium whitespace-pre-line">
                                     {desc}
                                 </div>
-                                <Link href={link} target="_blank">
-                                    <div className="flex justify-end items-end">
-                                        <button className="p-3 rounded-full border-4 border-gold bg-gray-100 hover:bg-gray-600 hover:text-eazy-main-100 text-eazy-main-75 transition ease-in duration-200">
-                                            <ArrowForward fontSize="large" />
-                                        </button>
-                                    </div>
-                                </Link>
+                                <div className="flex flex-row gap-4 justify-end">
+                                    {addLink ? (
+                                        <Link href={addLink}>
+                                            <div className="flex justify-end items-end">
+                                                <button className="p-3 rounded-full border-4 border-gold bg-gray-100 hover:bg-gray-600 hover:text-eazy-main-100 text-eazy-main-75 transition ease-in duration-200">
+                                                    <Notes fontSize="large" />
+                                                </button>
+                                            </div>
+                                        </Link>
+                                    ) : null}
+                                    <Link href={link} target="_blank">
+                                        <div className="flex justify-end items-end">
+                                            <button className="p-3 rounded-full border-4 border-gold bg-gray-100 hover:bg-gray-600 hover:text-eazy-main-100 text-eazy-main-75 transition ease-in duration-200">
+                                                <ArrowForward fontSize="large" />
+                                            </button>
+                                        </div>
+                                    </Link>
+                                </div>
                             </div>
                         ))}
                     </div>
