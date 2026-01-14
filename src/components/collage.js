@@ -16,16 +16,7 @@ export default function Collage() {
             'Google Auth'
         ]
     }, {
-        id: 4,
-        title: 'BonzaBoost',
-        link: 'https://www.bonzaboost.com/',
-        desc: 'A service allowing users to purchase to boosts and other services.',
-        framework: [
-            'NextJS',
-            'Sellix API'
-        ]
-    }, {
-        id: 2,
+        id: 3,
         title: 'Ensured Employment Services',
         link: 'https://www.ensuredemployment.com/',
         desc: 'An employment agency that allows for job seekers to submit resumes and employers to submit job openings. It also has a blog fetching articles to be read by the users.',
@@ -35,7 +26,16 @@ export default function Collage() {
             'Google Storage'
         ]
     }, {
-        id: 3,
+        id: 4,
+        title: 'Ultimate Watchlist',
+        link: '/projects',
+        addLink: '/projects/ultimate-watchlist/privacy-policy',
+        desc: 'Ultimate Watchlist helps you track and organize your TV shows, movies, and anime. You can search titles, add them to your library, and manage your watch progress.',
+        framework: [
+            'Swift'
+        ]
+    },{
+        id: 2,
         title: 'CADMEN Clinic',
         link: 'https://www.cadmenclinic.ca/',
         desc: 'Toronto’s Best Med Spa Experience. Offering Botox, fillers, laser treatments, and personalized skincare in Toronto for enhancing beauty and addressing your various aesthetic needs.',
@@ -43,7 +43,16 @@ export default function Collage() {
             'NextJS',
             'Notion API',
         ]
-    }]
+    }, {
+        id: 6,
+        title: 'BonzaBoost',
+        link: 'https://www.bonzaboost.com/',
+        desc: 'A service allowing users to purchase to boosts and other services.',
+        framework: [
+            'NextJS',
+            'Sellix API'
+        ]
+    },]
     const [dataLeft, setDataL] = useState([]);
     const [dataRight, setDataR] = useState([]);
 
