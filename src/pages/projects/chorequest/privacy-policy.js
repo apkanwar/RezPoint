@@ -2,11 +2,6 @@ import RoundedButton from "@/components/buttons/roundedButton";
 import { NextSeo } from "next-seo";
 
 export default function ChoreQuestPP() {
-    const lastUpdated = new Date().toLocaleDateString("en-US", {
-        month: "short",
-        day: "2-digit",
-        year: "numeric"
-    });
     return (
         <div className="min-h-screen bg-artic-blue dark:bg-midnight-black text-custom-black dark:text-artic-blue flex flex-col gap-10 py-12">
             <NextSeo
@@ -37,7 +32,7 @@ export default function ChoreQuestPP() {
             <div className="mx-auto w-full max-w-5xl px-6">
                 <div className="rounded-2xl border border-custom-black/10 dark:border-artic-blue/15 bg-white/70 dark:bg-custom-black backdrop-blur-md shadow-sm px-6 sm:px-10 py-8">
                     <h1 className="text-4xl sm:text-5xl font-headings font-semibold tracking-tight text-center">ChoreQuest Privacy Policy</h1>
-                    <p className="mt-3 text-sm opacity-80 text-center font-dText">Last updated: {lastUpdated}</p>
+                    <p className="mt-3 text-sm opacity-80 text-center font-dText">Last Updated: Jan 12, 2026</p>
 
                     <div className="mt-8 space-y-7 text-base leading-relaxed font-dText">
                         <p>
