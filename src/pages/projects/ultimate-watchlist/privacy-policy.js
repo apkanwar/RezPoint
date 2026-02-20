@@ -31,11 +31,11 @@ export default function UltimateWatchlistPP() {
             <div className="mx-auto w-full max-w-5xl px-6">
                 <div className="rounded-2xl border border-custom-black/10 dark:border-artic-blue/15 bg-white/70 dark:bg-custom-black backdrop-blur-md shadow-sm px-6 sm:px-10 py-8">
                     <h1 className="text-4xl sm:text-5xl font-headings font-semibold tracking-tight text-center">Ultimate Watchlist Privacy Policy</h1>
-                    <p className="mt-3 text-sm opacity-80 text-center font-dText">Last Updated: Jan 13, 2026</p>
+                    <p className="mt-3 text-sm opacity-80 text-center font-dText">Last Updated: Feb 20, 2026</p>
 
                     <div className="mt-8 space-y-7 text-base leading-relaxed font-dText">
                         <p>
-                            Ultimate Watchlist ("we", "our", "the app") is designed to work without creating accounts and without collecting personal data. Your watchlist and library are stored locally on your device.
+                            Ultimate Watchlist ("we", "our", "the app") is designed to work without creating accounts and without collecting personal data. By default, your watchlist and library are stored locally on your device. When you use the app while signed in to iCloud, it automatically syncs your library and watch progress to your personal iCloud account to keep data consistent across your devices; we do not receive or access this data.
                         </p>
 
                         <section className="space-y-2">
@@ -45,6 +45,9 @@ export default function UltimateWatchlistPP() {
                             </p>
                             <p>
                                 On macOS only, you may optionally link a local folder for a library item. When linked, the app can display the files/episodes found in that folder and can open selected files in an external video player.
+                            </p>
+                            <p>
+                                On iOS and macOS, when you are signed in to iCloud and have iCloud Drive enabled for Ultimate Watchlist, the app automatically syncs your library and watch progress across devices that use the same Apple ID.
                             </p>
                         </section>
 
@@ -57,6 +60,9 @@ export default function UltimateWatchlistPP() {
                                 <li>
                                     macOS only (optional): if you link a local folder, the app stores the folder reference/path locally so it can list local files and open them in an external player.
                                 </li>
+                                <li>
+                                    CloudKit sync (automatic when iCloud is available): your library items and watch progress are stored in your personal iCloud account’s private database. Apple, as the CloudKit provider, may receive device and account metadata needed to operate iCloud; we do not receive your Apple ID, name, or library contents.
+                                </li>
                             </ul>
                         </section>
 
@@ -67,6 +73,7 @@ export default function UltimateWatchlistPP() {
                                 <li>Perform searches and display title information returned from third-party content APIs.</li>
                                 <li>Maintain your local library, watchlist, and progress on your device.</li>
                                 <li>On macOS, list local files from a folder you choose and open selected files in your external player.</li>
+                                <li>Sync your library and watch progress between your devices when iCloud/CloudKit is available.</li>
                             </ul>
                         </section>
 
@@ -101,14 +108,14 @@ export default function UltimateWatchlistPP() {
                         <section className="space-y-2">
                             <h2 className="text-2xl font-headings font-semibold">Data Sharing</h2>
                             <p>
-                                Ultimate Watchlist does not sell your personal information. Aside from requests you initiate to the third-party content APIs when searching, we do not share personal data with third parties.
+                                Ultimate Watchlist does not sell your personal information. Aside from requests you initiate to the third-party content APIs when searching, we do not share personal data with third parties. When CloudKit sync runs, your data is stored within your personal iCloud account and processed by Apple subject to Apple’s privacy policy; we do not have access to that synced data.
                             </p>
                         </section>
 
                         <section className="space-y-2">
                             <h2 className="text-2xl font-headings font-semibold">Data Storage and Security</h2>
                             <p>
-                                Your watchlist and library data are stored locally on your device. If you enable folder linking on macOS, the selected folder reference/path is stored locally. No system is 100% secure, but we do not operate a server-side database for your library.
+                                Your watchlist and library data are stored locally on your device. If you enable folder linking on macOS, the selected folder reference/path is stored locally. When CloudKit sync is available, your library and watch progress are also stored in your private iCloud database tied to your Apple ID. Apple encrypts iCloud data in transit and at rest; we do not operate a server-side database for your library.
                             </p>
                         </section>
 
@@ -124,6 +131,7 @@ export default function UltimateWatchlistPP() {
                             <ul className="list-disc pl-6 space-y-1">
                                 <li>You can edit or delete items from your library within the app.</li>
                                 <li>On macOS, you can unlink any previously linked local folder at any time.</li>
+                                <li>You can stop CloudKit sync by disabling iCloud Drive/CloudKit for Ultimate Watchlist in your device settings or by signing out of iCloud. You can delete synced data from iCloud via your device settings.</li>
                                 <li>You can request support by contacting us at the email below.</li>
                             </ul>
                         </section>

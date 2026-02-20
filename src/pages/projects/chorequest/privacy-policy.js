@@ -5,15 +5,13 @@ export default function ChoreQuestPP() {
     return (
         <div className="min-h-screen bg-artic-blue dark:bg-midnight-black text-custom-black dark:text-artic-blue flex flex-col gap-10 py-12">
             <NextSeo
-                title="RezPoint UI | ChoreQuest Privacy Policy"
-                description='Read the Privacy Policy for ChoreQuest App. Beta Available on the iOS App Store!'
+                title="RezPoint UI | QuestNest Privacy Policy (app bundle: ChoreQuest)"
+                description='Read the Privacy Policy for QuestNest (app bundle name ChoreQuest). Beta available on the iOS App Store.'
                 canonical='https://www.rezpoint.xyz/projects/chorequest/privacy-policy'
                 openGraph={{
                     url: 'https://www.rezpoint.xyz/projects/chorequest/privacy-policy',
-                    title:
-                        "RezPoint UI | ChoreQuest Privacy Policy",
-                    description:
-                        'Read the Privacy Policy for ChoreQuest App. Beta Available on the iOS App Store!',
+                    title: "RezPoint UI | QuestNest Privacy Policy (app bundle: ChoreQuest)",
+                    description: 'Read the Privacy Policy for QuestNest (app bundle name ChoreQuest). Beta available on the iOS App Store.',
                     images: [
                         {
                             url: '/rezpointLogo-light.png',
@@ -31,17 +29,18 @@ export default function ChoreQuestPP() {
             
             <div className="mx-auto w-full max-w-5xl px-6">
                 <div className="rounded-2xl border border-custom-black/10 dark:border-artic-blue/15 bg-white/70 dark:bg-custom-black backdrop-blur-md shadow-sm px-6 sm:px-10 py-8">
-                    <h1 className="text-4xl sm:text-5xl font-headings font-semibold tracking-tight text-center">ChoreQuest Privacy Policy</h1>
-                    <p className="mt-3 text-sm opacity-80 text-center font-dText">Last Updated: Jan 12, 2026</p>
+                    <h1 className="text-4xl sm:text-5xl font-headings font-semibold tracking-tight text-center">QuestNest Privacy Policy</h1>
+                    <p className="mt-2 text-sm opacity-70 text-center font-dText">(App bundle name shown in Settings/TestFlight: ChoreQuest)</p>
+                    <p className="mt-3 text-sm opacity-80 text-center font-dText">Last Updated: Feb 20, 2026</p>
 
                     <div className="mt-8 space-y-7 text-base leading-relaxed font-dText">
                         <p>
-                            ChoreQuest ("we", "our", "the app") respects your privacy and is committed to protecting personal information.
+                            QuestNest (public app name; app bundle name "ChoreQuest") ("we", "our", "the app") respects your privacy and is committed to protecting personal information.
                         </p>
 
                         <section className="space-y-2">
                             <h2 className="text-2xl font-headings font-semibold">Information We Collect</h2>
-                            <p>ChoreQuest may collect the following information:</p>
+                            <p>QuestNest may collect the following information:</p>
                             <ul className="list-disc pl-6 space-y-1">
                                 <li>Account information (such as name and email) when you sign in using Sign in with Apple or Google</li>
                                 <li>App data you create in the app (for example, chores, rewards, and family setup details)</li>
@@ -61,7 +60,7 @@ export default function ChoreQuestPP() {
 
                         <section className="space-y-2">
                             <h2 className="text-2xl font-headings font-semibold">Third-Party Services</h2>
-                            <p>ChoreQuest may use third-party services to operate the app, such as:</p>
+                            <p>QuestNest may use third-party services to operate the app, such as:</p>
                             <ul className="list-disc pl-6 space-y-1">
                                 <li>Firebase (authentication, database, analytics/diagnostics)</li>
                                 <li>Apple Sign In</li>
@@ -72,7 +71,7 @@ export default function ChoreQuestPP() {
                         <section className="space-y-2">
                             <h2 className="text-2xl font-headings font-semibold">Future Advertising</h2>
                             <p>
-                                In future versions, ChoreQuest may display advertisements or promotional content. If we add third-party advertising (for example, an ad network), that provider may collect information such as device identifiers, approximate location, and ad interaction data to show and measure ads.
+                                In future versions, QuestNest may display advertisements or promotional content. If we add third-party advertising (for example, an ad network), that provider may collect information such as device identifiers, approximate location, and ad interaction data to show and measure ads.
                             </p>
                             <p>
                                 If advertising is added, we will update this policy as needed to reflect the specific providers used. If required, we will request permission through Apple’s App Tracking Transparency (ATT) prompt before tracking across apps and websites.
@@ -96,7 +95,7 @@ export default function ChoreQuestPP() {
                         <section className="space-y-2">
                             <h2 className="text-2xl font-headings font-semibold">Children’s Privacy</h2>
                             <p>
-                                ChoreQuest is intended for family use. We do not knowingly collect personal information from children without parental involvement. Parents/guardians are responsible for the accounts and data created for children.
+                                QuestNest is intended for family use. We do not knowingly collect personal information from children without parental involvement. Parents/guardians are responsible for the accounts and data created for children.
                             </p>
                         </section>
 
