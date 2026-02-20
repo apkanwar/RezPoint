@@ -64,7 +64,7 @@ export default function Headline({
           {primaryCta && (
             <Link
               href={primaryCta.href}
-              className="group flex items-center gap-2 rounded-xl bg-eazy-main-100 px-7 py-3.5 font-main text-[15px] font-bold text-white no-underline shadow-[0_6px_22px_rgba(0,153,255,0.4)] transition-all hover:-translate-y-0.5 hover:bg-[#00c1ff] hover:shadow-[0_10px_32px_rgba(0,193,255,0.5)]"
+              className="group flex items-center gap-2 rounded-xl bg-eazy-main-100 px-7 py-3.5 font-headings text-base font-bold text-white no-underline shadow-[0_6px_22px_rgba(0,153,255,0.4)] transition-all hover:-translate-y-0.5 hover:bg-[#00c1ff] hover:shadow-[0_10px_32px_rgba(0,193,255,0.5)]"
             >
               {primaryCta.label}
               {primaryCta.icon && <span className="transition-transform group-hover:translate-x-1">{primaryCta.icon}</span>}
@@ -73,7 +73,7 @@ export default function Headline({
           {secondaryCta && (
             <Link
               href={secondaryCta.href}
-              className="rounded-xl border-[1.5px] border-black/10 bg-white px-6 py-3.5 font-main text-[15px] font-semibold text-[#3a4a6b] no-underline shadow-[0_2px_12px_rgba(0,20,80,0.07)] transition-all hover:-translate-y-px hover:border-[rgba(0,153,255,0.2)] hover:text-eazy-main-100 hover:shadow-[0_8px_32px_rgba(0,20,80,0.10)]"
+              className="rounded-xl border-[1.5px] border-black/10 bg-white px-6 py-3.5 font-headings text-base font-semibold text-[#3a4a6b] no-underline shadow-[0_2px_12px_rgba(0,20,80,0.07)] transition-all hover:-translate-y-px hover:border-[rgba(0,153,255,0.2)] hover:text-eazy-main-100 hover:shadow-[0_8px_32px_rgba(0,20,80,0.10)]"
             >
               {secondaryCta.label}
             </Link>

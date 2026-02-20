@@ -1,4 +1,3 @@
-import RoundedButton from "@/components/rezpointUI/buttons/roundedButton";
 import Carousel from "@/components/rezpointUI/sliders/carousel";
 import RatingsCarousel from "@/components/rezpointUI/sliders/ratingsCarousel";
 import ImageViewer from "@/components/rezpointUI/sliders/imageViewer";

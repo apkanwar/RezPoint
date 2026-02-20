@@ -1,7 +1,6 @@
 import LoginNavbar from "@/components/rezpointUI/navbars/loginNavbar";
 import OnePageNavbar from "@/components/rezpointUI/navbars/onePageNavbar";
 import RoundedNavbar from "@/components/rezpointUI/navbars/roundedNavbar";
-import RoundedButton from "@/components/rezpointUI/buttons/roundedButton";
 import { NextSeo } from "next-seo";
 
 export default function NavbarPage() {

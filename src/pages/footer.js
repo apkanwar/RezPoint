@@ -1,4 +1,3 @@
-import RoundedButton from "@/components/rezpointUI/buttons/roundedButton";
 import SimpleFooter from "@/components/rezpointUI/footers/simpleFooter";
 import FooterWithIcons from "@/components/rezpointUI/footers/footerIcons";
 import DetailedFooter from "@/components/rezpointUI/footers/detailedFooter";

@@ -1,5 +1,5 @@
-import RoundedButton from "@/components/rezpointUI/buttons/roundedButton";
 import { NextSeo } from "next-seo";
+import Link from "next/link";
 
 export default function UltimateWatchlistPP() {
     return (
@@ -146,9 +146,9 @@ export default function UltimateWatchlistPP() {
                             <h2 className="text-2xl font-headings font-semibold">Contact</h2>
                             <p>
                                 Email:{" "}
-                                <a className="underline underline-offset-4 hover:text-eazy-main-100" href="mailto:atinderpaulk@rezpoint.xyz">
+                                <Link className="underline underline-offset-4 hover:text-eazy-main-100" href="mailto:atinderpaulk@rezpoint.xyz">
                                     atinderpaulk@rezpoint.xyz
-                                </a>
+                                </Link>
                             </p>
                         </section>
                     </div>

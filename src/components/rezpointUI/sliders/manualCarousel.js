@@ -9,7 +9,7 @@ export default function ManualCarousel(props) {
     return (
         <div className="flex flex-col lg:gap-11">
             <div className="flex justify-between items-center my-8 lg:my-0">
-                <h2 className="font-headings text-2xl font-medium lg:text-4xl">{props.title}</h2>
+                <h2 className="font-headings text-2xl font-semibold lg:text-4xl">{props.title}</h2>
 
                 {/* Small Screens */}
                 <div className="flex text-center gap-5 lg:hidden">
