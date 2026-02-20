@@ -5,12 +5,12 @@ export default function UltimateWatchlistPP() {
     return (
         <div className="min-h-screen bg-artic-blue dark:bg-midnight-black text-custom-black dark:text-artic-blue flex flex-col gap-10 py-32">
             <NextSeo
-                title="RezPoint UI | Ultimate Watchlist Privacy Policy"
+                title="RezPoint | Ultimate Watchlist Privacy Policy"
                 description="Read the Privacy Policy for Ultimate Watchlist — track TV shows, movies, and anime across iOS and macOS."
                 canonical="https://www.rezpoint.xyz/projects/ultimate-watchlist/privacy-policy"
                 openGraph={{
                     url: "https://www.rezpoint.xyz/projects/ultimate-watchlist/privacy-policy",
-                    title: "RezPoint UI | Ultimate Watchlist Privacy Policy",
+                    title: "RezPoint | Ultimate Watchlist Privacy Policy",
                     description:
                         "Read the Privacy Policy for Ultimate Watchlist — track TV shows, movies, and anime across iOS and macOS.",
                     images: [
@@ -22,7 +22,7 @@ export default function UltimateWatchlistPP() {
                             type: 'image/png'
                         }
                     ],
-                    siteName: 'RezPoint UI'
+                    siteName: 'RezPoint'
                 }}
             />
 

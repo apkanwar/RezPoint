@@ -81,13 +81,13 @@ export default function SlidersPage() {
     return (
         <div className="flex flex-col gap-10 py-40">
             <NextSeo
-                title="RezPoint UI | Slider Designs"
+                title="RezPoint | Slider Designs"
                 description='Check out some of the slider designs we can create for you. Custom ones can also be desinged and created to spec.'
                 canonical='https://www.rezpoint.xyz/sliders'
                 openGraph={{
                     url: 'https://www.rezpoint.xyz/sliders',
                     title:
-                        "RezPoint UI | Slider Designs",
+                        "RezPoint | Slider Designs",
                     description:
                         'Check out some of the slider designs we can create for you. Custom ones can also be desinged and created to spec.',
                     images: [
@@ -99,7 +99,7 @@ export default function SlidersPage() {
                             type: 'image/png'
                         }
                     ],
-                    siteName: 'RezPoint UI'
+                    siteName: 'RezPoint'
                 }}
             />
 

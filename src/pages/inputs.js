@@ -42,13 +42,13 @@ export default function InputsPage() {
     return (
         <div className="p-16 flex flex-col gap-10 py-40">
             <NextSeo
-                title="RezPoint UI | Input Designs"
+                title="RezPoint | Input Designs"
                 description='Check out some of the input designs we can create for you. Custom ones can also be desinged and created to spec.'
                 canonical='https://www.rezpoint.xyz/inputs'
                 openGraph={{
                     url: 'https://www.rezpoint.xyz/inputs',
                     title:
-                        "RezPoint UI | Input Designs",
+                        "RezPoint | Input Designs",
                     description:
                         'Check out some of the input designs we can create for you. Custom ones can also be desinged and created to spec.',
                     images: [
@@ -60,7 +60,7 @@ export default function InputsPage() {
                             type: 'image/png'
                         }
                     ],
-                    siteName: 'RezPoint UI'
+                    siteName: 'RezPoint'
                 }}
             />
 

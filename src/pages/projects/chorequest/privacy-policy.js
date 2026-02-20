@@ -5,13 +5,13 @@ export default function ChoreQuestPP() {
     return (
         <div className="min-h-screen bg-artic-blue dark:bg-midnight-black text-custom-black dark:text-artic-blue flex flex-col gap-10 py-32">
             <NextSeo
-                title="RezPoint UI | QuestNest Privacy Policy (app bundle: ChoreQuest)"
-                description='Read the Privacy Policy for QuestNest (app bundle name ChoreQuest). Beta available on the iOS App Store.'
+                title="RezPoint | QuestNest Privacy Policy"
+                description='Read the Privacy Policy for QuestNest. Beta available on the iOS App Store.'
                 canonical='https://www.rezpoint.xyz/projects/chorequest/privacy-policy'
                 openGraph={{
                     url: 'https://www.rezpoint.xyz/projects/chorequest/privacy-policy',
-                    title: "RezPoint UI | QuestNest Privacy Policy (app bundle: ChoreQuest)",
-                    description: 'Read the Privacy Policy for QuestNest (app bundle name ChoreQuest). Beta available on the iOS App Store.',
+                    title: "RezPoint | QuestNest Privacy Policy",
+                    description: 'Read the Privacy Policy for QuestNest. Beta available on the iOS App Store.',
                     images: [
                         {
                             url: '/rezpointLogo-light.png',
@@ -21,7 +21,7 @@ export default function ChoreQuestPP() {
                             type: 'image/png'
                         }
                     ],
-                    siteName: 'RezPoint UI'
+                    siteName: 'RezPoint'
                 }}
             />
 
@@ -30,7 +30,7 @@ export default function ChoreQuestPP() {
             <div className="mx-auto w-full max-w-5xl px-6">
                 <div className="rounded-2xl border border-custom-black/10 dark:border-artic-blue/15 bg-white/70 dark:bg-custom-black backdrop-blur-md shadow-sm px-6 sm:px-10 py-8">
                     <h1 className="text-4xl sm:text-5xl font-headings font-semibold tracking-tight text-center">QuestNest Privacy Policy</h1>
-                    <p className="mt-2 text-sm opacity-70 text-center font-dText">(App bundle name shown in Settings/TestFlight: ChoreQuest)</p>
+                    <p className="mt-2 text-sm opacity-70 text-center font-dText">(Previously ChoreQuest)</p>
                     <p className="mt-3 text-sm opacity-80 text-center font-dText">Last Updated: Feb 20, 2026</p>
 
                     <div className="mt-8 space-y-7 text-base leading-relaxed font-dText">

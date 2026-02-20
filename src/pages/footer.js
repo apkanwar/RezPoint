@@ -7,13 +7,13 @@ export default function FooterPage() {
     return (
         <div className="flex flex-col gap-10 py-40">
             <NextSeo
-                title="RezPoint UI | Footer Designs"
+                title="RezPoint | Footer Designs"
                 description='Check out some of the footer designs we can create for you. Custom ones can also be desinged and created to spec.'
                 canonical='https://www.rezpoint.xyz/footer'
                 openGraph={{
                     url: 'https://www.rezpoint.xyz/footer',
                     title:
-                        "RezPoint UI | Footer Designs",
+                        "RezPoint | Footer Designs",
                     description:
                         'Check out some of the footer designs we can create for you. Custom ones can also be desinged and created to spec.',
                     images: [
@@ -25,7 +25,7 @@ export default function FooterPage() {
                             type: 'image/png'
                         }
                     ],
-                    siteName: 'RezPoint UI'
+                    siteName: 'RezPoint'
                 }}
             />
 

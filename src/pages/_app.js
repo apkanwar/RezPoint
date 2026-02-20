@@ -12,7 +12,7 @@ export default function App({ Component, pageProps }) {
         openGraph={{
           type: 'website',
           locale: 'en',
-          siteName: 'RezPoint UI'
+          siteName: 'RezPoint'
         }}
       />
 
