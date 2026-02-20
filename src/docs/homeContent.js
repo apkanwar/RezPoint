@@ -32,7 +32,7 @@ export const SUBMENU_ITEMS = [
 ];
 
 export const NAV_ITEMS = {
-  brand: { name: "Rez", accent: "#0099FF" },
+  brand: { name: "Rez", accentText: 'Point', accent: "#0099FF", logo: '/logo.png' },
   links: [
     { id: "projects", label: "Projects", href: "/projects" }
   ],

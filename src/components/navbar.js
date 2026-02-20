@@ -3,6 +3,7 @@ import Link from "next/link";
 import { Menu, X } from "lucide-react";
 import UIComponentsDropdown from "./UIComponentsDropdown";
 import { openContactModal } from "@/utils/contactModal";
+import Image from "next/image";
 
 export default function NavbarPrimary({ brand, menuLinks = [], dropdownItems = [], cta, navItems, onNavigate }) {
   const [mobileOpen, setMobileOpen] = useState(false);
@@ -80,19 +81,19 @@ export default function NavbarPrimary({ brand, menuLinks = [], dropdownItems = [
           onClick={(e) => handleNavClick(resolvedBrand?.href ?? "/", e)}
           className="group flex items-center gap-2.5 no-underline"
         >
-          <div className="flex h-[34px] w-[34px] items-center justify-center rounded-[10px] bg-gradient-to-br from-[#0099FF] to-[#00c1ff] shadow-[0_4px_14px_rgba(0,153,255,0.35)] transition-shadow group-hover:shadow-[0_6px_22px_rgba(0,193,255,0.55)]">
-            {resolvedBrand?.logoSvg ? (
-              resolvedBrand.logoSvg
-            ) : (
+          {resolvedBrand?.logo ? (
+            <Image src={resolvedBrand.logo} width={24} height={24} alt="Brand logo" />
+          ) : (
+            <div className="flex h-[34px] w-[34px] items-center justify-center rounded-[10px] bg-gradient-to-br from-[#0099FF] to-[#00c1ff] shadow-[0_4px_14px_rgba(0,153,255,0.35)] transition-shadow group-hover:shadow-[0_6px_22px_rgba(0,193,255,0.55)]">
               <svg className="h-[18px] w-[18px]" viewBox="0 0 24 24" fill="none" stroke="white" strokeWidth="2" strokeLinecap="round" strokeLinejoin="round">
                 <path d="M12 2L2 7l10 5 10-5-10-5zM2 17l10 5 10-5M2 12l10 5 10-5" />
               </svg>
-            )}
-          </div>
-          <span className="font-main text-[1.28rem] font-extrabold tracking-[-0.03em] text-[#0d1526] sm:text-[1.35rem]">
-            {resolvedBrand?.name ?? "Rez"}
+            </div>
+          )}
+          <span className="font-dText tracking-wide text-2xl font-extrabold text-custom-black">
+            {resolvedBrand?.name}
             <span className="text-eazy-main-100" style={{ color: brandAccent }}>
-              {resolvedBrand?.accentText ?? "Point"}
+              {resolvedBrand?.accentText}
             </span>
           </span>
         </Link>
