@@ -70,7 +70,7 @@ export default function Collage() {
     }, []);
 
     return (
-        <section id="projectsCard" className="mx-4 xl:mx-auto py-24">
+        <section id="projectsCard" className="mx-4 xl:mx-auto py-8">
             <div className="mx-auto max-w-5xl flex flex-col">
                 <div className="py-8 w-full flex justify-center items-center bg-custom-black dark:bg-gray-300 rounded-xl border-4 border-gold">
                     <p className="font-dText font-semibold text-white dark:text-custom-black text-2xl">
@@ -82,7 +82,7 @@ export default function Collage() {
                     <div className="flex flex-col gap-8">
                         {dataLeft.map(({ id, title, desc, link, framework, addLink }) => (
                             <div key={id} value={id} className="flex flex-col gap-8 bg-custom-black rounded-xl p-16 dark:bg-gray-100 border-4 border-gold">
-                                <h2 className="font-headings text-3xl text-center font-semibold text-custom-black">{title}</h2>
+                                <h2 className="font-headings text-3xl text-center font-semibold text-white">{title}</h2>
                                 <div className="flex flex-row font-headings gap-3 flex-wrap">
                                     {framework.map(fw => {
                                         return (
@@ -118,7 +118,7 @@ export default function Collage() {
                     <div className="flex flex-col gap-8">
                         {dataRight.map(({ id, title, desc, link, framework, addLink }) => (
                             <div key={id} value={id} className="flex flex-col gap-8 bg-custom-black rounded-xl p-16 dark:bg-gray-100 dark:text-custom-black border-4 border-gold">
-                                <h2 className="font-headings text-3xl text-center font-semibold text-custom-black">{title}</h2>
+                                <h2 className="font-headings text-3xl text-center font-semibold text-white">{title}</h2>
                                 <div className="flex flex-row font-headings gap-3 flex-wrap">
                                     {framework.map(fw => {
                                         return (

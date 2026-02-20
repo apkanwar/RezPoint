@@ -1,9 +1,9 @@
-import RoundedButton from "@/components/buttons/roundedButton";
-import Carousel from "@/components/sliders/carousel";
-import RatingsCarousel from "@/components/sliders/ratingsCarousel";
-import ImageViewer from "@/components/sliders/imageViewer";
-import InformationSteps from "@/components/sliders/infoSteps";
-import ManualCarousel from "@/components/sliders/manualCarousel";
+import RoundedButton from "@/components/rezpointUI/buttons/roundedButton";
+import Carousel from "@/components/rezpointUI/sliders/carousel";
+import RatingsCarousel from "@/components/rezpointUI/sliders/ratingsCarousel";
+import ImageViewer from "@/components/rezpointUI/sliders/imageViewer";
+import InformationSteps from "@/components/rezpointUI/sliders/infoSteps";
+import ManualCarousel from "@/components/rezpointUI/sliders/manualCarousel";
 import { NextSeo } from "next-seo";
 
 export default function SlidersPage() {
@@ -80,7 +80,7 @@ export default function SlidersPage() {
     }]
 
     return (
-        <div className="flex flex-col gap-10 my-10">
+        <div className="flex flex-col gap-10 py-40">
             <NextSeo
                 title="RezPoint UI | Slider Designs"
                 description='Check out some of the slider designs we can create for you. Custom ones can also be desinged and created to spec.'
@@ -112,10 +112,6 @@ export default function SlidersPage() {
             </div>
             <div className="flex flex-col py-4 px-8 gap-8 lg:p-36 lg:py-20 lg:gap-36">
                 <ManualCarousel title="My Items" content={items} />
-            </div>
-
-            <div className="fixed bottom-5 left-5">
-                <RoundedButton page={"/"} value={"← Home"} />
             </div>
         </div>
     )

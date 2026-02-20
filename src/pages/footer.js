@@ -1,12 +1,12 @@
-import RoundedButton from "@/components/buttons/roundedButton";
-import SimpleFooter from "@/components/footers/simpleFooter";
-import FooterWithIcons from "@/components/footers/footerIcons";
-import DetailedFooter from "@/components/footers/detailedFooter";
+import RoundedButton from "@/components/rezpointUI/buttons/roundedButton";
+import SimpleFooter from "@/components/rezpointUI/footers/simpleFooter";
+import FooterWithIcons from "@/components/rezpointUI/footers/footerIcons";
+import DetailedFooter from "@/components/rezpointUI/footers/detailedFooter";
 import { NextSeo } from "next-seo";
 
 export default function FooterPage() {
     return (
-        <div className="flex flex-col gap-10 my-10">
+        <div className="flex flex-col gap-10 py-40">
             <NextSeo
                 title="RezPoint UI | Footer Designs"
                 description='Check out some of the footer designs we can create for you. Custom ones can also be desinged and created to spec.'
@@ -33,10 +33,6 @@ export default function FooterPage() {
             <SimpleFooter />
             <FooterWithIcons />
             <DetailedFooter />
-
-            <div className="fixed bottom-5 left-5">
-                <RoundedButton page={"/"} value={"← Home"} />
-            </div>
         </div>
     )
 }

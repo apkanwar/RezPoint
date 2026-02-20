@@ -1,9 +1,9 @@
-import RoundedButton from "@/components/buttons/roundedButton";
+import RoundedButton from "@/components/rezpointUI/buttons/roundedButton";
 import { NextSeo } from "next-seo";
 
 export default function UltimateWatchlistPP() {
     return (
-        <div className="min-h-screen bg-artic-blue dark:bg-midnight-black text-custom-black dark:text-artic-blue flex flex-col gap-10 py-12">
+        <div className="min-h-screen bg-artic-blue dark:bg-midnight-black text-custom-black dark:text-artic-blue flex flex-col gap-10 py-32">
             <NextSeo
                 title="RezPoint UI | Ultimate Watchlist Privacy Policy"
                 description="Read the Privacy Policy for Ultimate Watchlist — track TV shows, movies, and anime across iOS and macOS."
@@ -27,7 +27,6 @@ export default function UltimateWatchlistPP() {
             />
 
             {/* Privacy Policy */}
-            
             <div className="mx-auto w-full max-w-5xl px-6">
                 <div className="rounded-2xl border border-custom-black/10 dark:border-artic-blue/15 bg-white/70 dark:bg-custom-black backdrop-blur-md shadow-sm px-6 sm:px-10 py-8">
                     <h1 className="text-4xl sm:text-5xl font-headings font-semibold tracking-tight text-center">Ultimate Watchlist Privacy Policy</h1>
@@ -153,12 +152,6 @@ export default function UltimateWatchlistPP() {
                             </p>
                         </section>
                     </div>
-                </div>
-            </div>
-
-            <div className="fixed bottom-5 left-5">
-                <div className="rounded-full bg-white/70 dark:bg-custom-black/40 border border-custom-black/10 dark:border-artic-blue/15 backdrop-blur-md">
-                    <RoundedButton page={"/projects"} value={"← All Projects"} />
                 </div>
             </div>
         </div>

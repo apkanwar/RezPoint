@@ -1,4 +1,4 @@
-import { Html, Head, Main, NextScript } from 'next/document'
+import { Html, Head, Main, NextScript } from "next/document"
 
 export default function Document() {
   return (
@@ -6,7 +6,7 @@ export default function Document() {
       <Head>
         <link rel="Shortcut Icon" href="roundedIcon.png" />
       </Head>
-      <body className="bg-artic-blue dark:bg-custom-black">
+      <body>
         <Main />
         <NextScript />
       </body>

@@ -1,104 +1,58 @@
-import BigLogo from "@/components/bigLogo";
-import DetailedButtonRow from "@/components/buttons/buttonedButtonRow";
-import ButtonRow from "@/components/buttons/buttonRow";
-import FAB from "@/components/fab";
-import { NextSeo } from 'next-seo'
+import { NextSeo } from "next-seo";
+import { FEATURES, STATS, TECH, HERO_STATUS, HEADLINE } from "@/docs/homeContent";
+import Headline from "@/components/headline";
+import TechStrip from "@/components/strip";
+import FeatureStatGrid from "@/components/features";
+import StatusBadge from "@/components/badge";
+
 
 export default function Home() {
-  const UIComponents = [{
-    id: '1',
-    name: 'Navbar',
-    link: '/navbar',
-    color: {
-      background: '#0099FF',
-      backgroundHover: '#00c1ffe6',
-      border: 'transparent',
-      text: 'white',
-      textHover: 'white'
-    }
-  }, {
-    id: '2',
-    name: 'Footer',
-    link: '/footer',
-    color: {
-      background: '#0099FF',
-      backgroundHover: '#00c1ffe6',
-      border: 'transparent',
-      text: 'white',
-      textHover: 'white'
-    }
-  }, {
-    id: '3',
-    name: 'Sliders',
-    link: '/sliders',
-    color: {
-      background: '#0099FF',
-      backgroundHover: '#00c1ffe6',
-      border: 'transparent',
-      text: 'white',
-      textHover: 'white'
-    }
-  }, {
-    id: '4',
-    name: 'Inputs',
-    link: '/inputs',
-    color: {
-      background: '#0099FF',
-      backgroundHover: '#00c1ffe6',
-      border: 'transparent',
-      text: 'white',
-      textHover: 'white'
-    }
-  }];
-
-  const MainButtons = [{
-    id: '1',
-    name: 'Projects',
-    link: '/projects',
-    color: {
-      background: 'transparent',
-      backgroundHover: '#1B1C1E',
-      border: '#1B1C1E',
-      text: '#1B1C1E',
-      textHover: 'white'
-    }
-  }];
-
   return (
     <>
       <NextSeo
         title="RezPoint UI | Toronto's Premier Solo UI and UX Developer"
-        description='Offering to build you the website you need for your small business and offering our range of full stack developement and design services.'
-        canonical='https://www.rezpoint.xyz/'
+        description="Offering to build you the website you need for your small business and offering our range of full stack developement and design services."
+        canonical="https://www.rezpoint.xyz/"
         openGraph={{
-          url: 'https://www.rezpoint.xyz/',
-          title:
-            "RezPoint UI | Toronto's Premier Solo UI and UX Developer",
+          url: "https://www.rezpoint.xyz/",
+          title: "RezPoint UI | Toronto's Premier Solo UI and UX Developer",
           description:
-            'Offering to build you the website you need for your small business and offering our range of full stack developement and design services',
+            "Offering to build you the website you need for your small business and offering our range of full stack developement and design services",
           images: [
             {
-              url: '/rezpointLogo-light.png',
+              url: "/rezpointLogo-light.png",
               width: 500,
               height: 500,
-              alt: 'RezPoint Banner Light',
-              type: 'image/png'
-            }
+              alt: "RezPoint Banner Light",
+              type: "image/png",
+            },
           ],
-          siteName: 'RezPoint UI'
+          siteName: "RezPoint UI",
         }}
       />
 
-      <FAB />
+      <main className="relative min-h-screen w-screen overflow-hidden font-dText text-[#0d1526]">
 
-      <div className="w-full min-h-screen bg-gradient-to-b from-white from-0% via-eazy-main-25 via-50% to-white to-100% dark:bg-none">
-        <BigLogo />
-        <div className="flex flex-col gap-12">
-          <ButtonRow buttons={MainButtons} title='Take a Look at Some of Our Projects' />
-          <DetailedButtonRow buttons={UIComponents} title='UI Components'
-            description='Take a look at some of the UI components that I previously designed and used in my previous projects.' />
-        </div>
-      </div>
+        <section className="relative z-10 mx-auto grid max-w-[1400px] grid-cols-1 items-center gap-10 px-6 pb-24 pt-[110px] md:grid-cols-2 md:px-14 min-h-[calc(100vh-66px)]">
+          <div className="flex flex-col items-start">
+            <StatusBadge {...HERO_STATUS} />
+            <Headline
+              lines={HEADLINE.lines}
+              accentWord={HEADLINE.accentWord}
+              cursiveWord={HEADLINE.cursiveWord}
+              subheading={HEADLINE.subheading}
+              primaryCta={HEADLINE.primaryCta}
+              secondaryCta={HEADLINE.secondaryCta}
+            />
+          </div>
+
+          <FeatureStatGrid features={FEATURES} stats={STATS} accentColor="#0099FF" />
+        </section>
+
+        <TechStrip techList={TECH} />
+
+        <div className="fixed bottom-[42px] left-0 right-0 z-40 h-[3px] bg-gradient-to-r from-transparent via-[#0099FF] to-transparent opacity-60 [animation:fadeIn_1s_ease_1.4s_both]" />
+      </main>
     </>
-  )
+  );
 }

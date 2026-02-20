@@ -42,10 +42,28 @@ module.exports = withMT({
         'dText': ['Montserrat', 'sans-serif'],
         'numbers': ['Inter', 'sans-serif'],
         'main': ['League Spartan', 'sans-serif'],
-        'main': ['League Spartan', 'sans-serif'],
         'jSans': ['Noto Sans', 'sans-serif'],
         'cursive': ['Courgette', 'cursive']
       },
+      keyframes: {
+        fadeUp: {
+          from: { opacity: '0', transform: 'translateY(20px)' },
+          to:   { opacity: '1', transform: 'translateY(0)' },
+        },
+        fadeIn: {
+          from: { opacity: '0' },
+          to:   { opacity: '1' },
+        },
+        slideDown: {
+          from: { opacity: '0', transform: 'translateY(-100%)' },
+          to:   { opacity: '1', transform: 'translateY(0)' },
+        },
+      },
+      animation: {
+        'fade-up':    'fadeUp 0.6s cubic-bezier(.22,1,.36,1) both',
+        'fade-in':    'fadeIn 0.8s ease both',
+        'slide-down': 'slideDown 0.55s cubic-bezier(.22,1,.36,1) both',
+      }
     }
   },
   plugins: [],

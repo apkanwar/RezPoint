@@ -1,9 +1,9 @@
-import RoundedButton from "@/components/buttons/roundedButton";
+import RoundedButton from "@/components/rezpointUI/buttons/roundedButton";
 import { NextSeo } from "next-seo";
 
 export default function ChoreQuestPP() {
     return (
-        <div className="min-h-screen bg-artic-blue dark:bg-midnight-black text-custom-black dark:text-artic-blue flex flex-col gap-10 py-12">
+        <div className="min-h-screen bg-artic-blue dark:bg-midnight-black text-custom-black dark:text-artic-blue flex flex-col gap-10 py-32">
             <NextSeo
                 title="RezPoint UI | QuestNest Privacy Policy (app bundle: ChoreQuest)"
                 description='Read the Privacy Policy for QuestNest (app bundle name ChoreQuest). Beta available on the iOS App Store.'
@@ -117,18 +117,12 @@ export default function ChoreQuestPP() {
                             <h2 className="text-2xl font-headings font-semibold">Contact</h2>
                             <p>
                                 Email:{" "}
-                                <a className="underline underline-offset-4 hover:text-eazy-main-100" href="mailto:atinderpaulk@rezpoint.xyz">
+                                <a className="underline underline-offset-4 hover:text-eazy-main-100 text" href="mailto:atinderpaulk@rezpoint.xyz">
                                     atinderpaulk@rezpoint.xyz
                                 </a>
                             </p>
                         </section>
                     </div>
-                </div>
-            </div>
-
-            <div className="fixed bottom-5 left-5">
-                <div className="rounded-full bg-white/70 dark:bg-custom-black/40 border border-custom-black/10 dark:border-artic-blue/15 backdrop-blur-md">
-                    <RoundedButton page={"/projects"} value={"← All Projects"} />
                 </div>
             </div>
         </div>

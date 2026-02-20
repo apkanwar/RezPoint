@@ -1,10 +1,10 @@
-import RoundedButton from "@/components/buttons/roundedButton";
-import InputField from "@/components/inputs/htmlInputs";
-import TextArea from "@/components/inputs/textarea";
-import CheckboxInput from "@/components/inputs/checkbox";
-import RangeSlider from "@/components/inputs/rangeSlider";
+import RoundedButton from "@/components/rezpointUI/buttons/roundedButton";
+import InputField from "@/components/rezpointUI/inputs/htmlInputs";
+import TextArea from "@/components/rezpointUI/inputs/textarea";
+import CheckboxInput from "@/components/rezpointUI/inputs/checkbox";
+import RangeSlider from "@/components/rezpointUI/inputs/rangeSlider";
 import { useState } from "react";
-import Inputs_Select from "@/components/inputs/select";
+import Inputs_Select from "@/components/rezpointUI/inputs/select";
 import { NextSeo } from "next-seo";
 
 const ShortInputs = [
@@ -41,7 +41,7 @@ export default function InputsPage() {
     };
 
     return (
-        <div className="p-16 flex flex-col gap-10 my-10">
+        <div className="p-16 flex flex-col gap-10 py-40">
             <NextSeo
                 title="RezPoint UI | Input Designs"
                 description='Check out some of the input designs we can create for you. Custom ones can also be desinged and created to spec.'
@@ -125,10 +125,6 @@ export default function InputsPage() {
                     { name: 'Weekly', value: 52 },
                     { name: 'Monthly', value: 12 }]}
                 />
-            </div>
-
-            <div className="fixed bottom-5 left-5">
-                <RoundedButton page={"/"} value={"← Home"} />
             </div>
         </div>
     )
