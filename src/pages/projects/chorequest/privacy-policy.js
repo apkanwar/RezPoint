@@ -86,6 +86,9 @@ export default function ChoreQuestPP() {
                             <p>
                                 E-gift cards are delivered to the user within the QuestNest app rather than being sent to an external email address or phone number through Giftbit.
                             </p>
+                            <p>
+                                If a family is deleted, any remaining funds in that family wallet will be lost.
+                            </p>
                         </section>
 
                         <section className="space-y-2">
@@ -123,6 +126,9 @@ export default function ChoreQuestPP() {
                             <h2 className="text-2xl font-headings font-semibold">Your Choices</h2>
                             <p>
                                 You can request deletion of your account and associated data by contacting us at the email below.
+                            </p>
+                            <p>
+                                Please note that deleting a family will remove its wallet and any remaining family wallet funds will be lost.
                             </p>
                         </section>
 
