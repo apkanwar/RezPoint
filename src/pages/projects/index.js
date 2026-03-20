@@ -45,7 +45,7 @@ export default function ProjectsPage() {
               </span>
             </h1>
             <p className="mt-4 text-lg leading-7">
-              A curated selection of completed projects — from SaaS platforms and dashboards to e-commerce storefronts and
+              A curated selection of completed projects, from SaaS platforms and dashboards to e-commerce storefronts and
               mobile apps.
             </p>
           </div>

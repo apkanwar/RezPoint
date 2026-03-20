@@ -20,7 +20,7 @@ export const HEADLINE = {
   lines: ["We build", "software that", "works for you."],
   accentWord: "software",
   cursiveWord: "works",
-  subheading: "RezPoint delivers end-to-end software development solutions for businesses ready to scale — from product architecture to polished UI that your users will love.",
+  subheading: "RezPoint delivers end-to-end software development solutions for businesses ready to scale, from product architecture to polished UI that your users will love.",
   primaryCta: { label: "View Our Work", href: "/projects", icon: <ArrowRight size={16} /> }
 };
 
