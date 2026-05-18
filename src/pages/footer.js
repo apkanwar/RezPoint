@@ -10,6 +10,8 @@ export default function FooterPage() {
                 title="RezPoint | Footer Designs"
                 description='Check out some of the footer designs we can create for you. Custom ones can also be desinged and created to spec.'
                 canonical='https://www.rezpoint.xyz/footer'
+                noindex
+                nofollow
                 openGraph={{
                     url: 'https://www.rezpoint.xyz/footer',
                     title:

@@ -84,6 +84,8 @@ export default function SlidersPage() {
                 title="RezPoint | Slider Designs"
                 description='Check out some of the slider designs we can create for you. Custom ones can also be desinged and created to spec.'
                 canonical='https://www.rezpoint.xyz/sliders'
+                noindex
+                nofollow
                 openGraph={{
                     url: 'https://www.rezpoint.xyz/sliders',
                     title:

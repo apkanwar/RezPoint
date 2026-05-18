@@ -3,5 +3,5 @@ module.exports = {
     generateRobotsTxt: true,
     sitemapSize: 50000,
     generateIndexSitemap: false,
-    exclude: [],
+    exclude: ['/navbar', '/footer', '/inputs', '/sliders'],
 }

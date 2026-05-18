@@ -1,45 +1,68 @@
-import { ArrowRight, PanelTop, PanelBottom, SlidersHorizontal, FormInput } from "lucide-react";
+import { ArrowRight } from "lucide-react";
 
 export const FEATURES = [
-  { id: "f-core", emoji: "⚡", title: "Full-Stack Development", desc: "React, Next.js, Node.js & more. We own every layer from database to UI.", tag: "Core", bgColor: "#eff6ff" },
-  { id: "f-design", emoji: "🎨", title: "UI / UX Design Systems", desc: "Production-ready component libraries and design systems built to scale.", tag: "Design", bgColor: "#e6fffb" },
-  { id: "f-devops", emoji: "🚀", title: "Scalable Deployment", desc: "Cloud infrastructure, CI/CD pipelines and performance optimization.", tag: "DevOps", bgColor: "#f3e8ff" }
+  {
+    id: "f-audience",
+    emoji: "🏪",
+    title: "Who I Help",
+    desc: "Small businesses that need a first website, a redesign, or a better way to turn visitors into leads.",
+    tag: "Audience",
+    bgColor: "#eff6ff",
+  },
+  {
+    id: "f-build",
+    emoji: "🧩",
+    title: "What I Build",
+    desc: "Business websites, landing pages, lead forms, and booking or intake flows tailored to your services.",
+    tag: "Service",
+    bgColor: "#e6fffb",
+  },
+  {
+    id: "f-result",
+    emoji: "📈",
+    title: "What You Get",
+    desc: "A polished website that looks professional, works on mobile, and makes it easier for customers to contact you.",
+    tag: "Outcome",
+    bgColor: "#f3e8ff",
+  },
 ];
 
 export const STATS = [
-  { id: "years", value: "3+", label: "Years Active" },
-  { id: "projects", value: "20+", label: "Projects Built" },
-  { id: "focus", value: "100%", label: "Client Focus" }
+  { id: "starter", value: "$1K", label: "Starter websites" },
+  { id: "business", value: "$3K", label: "Business websites" },
+  { id: "growth", value: "$5K", label: "Growth builds" },
 ];
 
-export const TECH = ["Next.js", "JavaScript", "TypeScript", "Node.js", "Tailwind CSS", "Firebase", "AWS", "Docker", "LLMs", "Swift"];
+export const TECH = [
+  "Small Business Websites",
+  "Landing Pages",
+  "Website Redesigns",
+  "Lead Forms",
+  "Booking Flows",
+  "Mobile Optimization",
+  "Basic SEO Setup",
+];
 
-export const HERO_STATUS = { status: "Available", location: "Toronto, Canada", accentColor: "#16c76e" };
+export const HERO_STATUS = { status: "Open for new projects", location: "Toronto, Canada", accentColor: "#16c76e" };
 
 export const HEADLINE = {
-  lines: ["We build", "software that", "works for you."],
-  accentWord: "software",
-  cursiveWord: "works",
-  subheading: "RezPoint delivers end-to-end software development solutions for businesses ready to scale, from product architecture to polished UI that your users will love.",
-  primaryCta: { label: "View Our Work", href: "/projects", icon: <ArrowRight size={16} /> }
+  lines: ["Websites for", "small businesses", "that bring leads."],
+  accentWord: "small businesses",
+  cursiveWord: "leads",
+  subheading:
+    "I help small businesses launch or redesign websites that look credible, work on every screen, and make it easier for customers to reach out for quotes and bookings.",
+  primaryCta: { label: "Request a Quote", href: "/contact", icon: <ArrowRight size={16} /> },
+  secondaryCta: { label: "See Pricing", href: "/pricing" },
 };
 
-export const SUBMENU_ITEMS = [
-  { id: "navbars", label: "Navbars", desc: "Navigation bar components", href: "/navbar", icon: <PanelTop size={14} /> },
-  { id: "footers", label: "Footers", desc: "Footer section components", href: "/footer", icon: <PanelBottom size={14} /> },
-  { id: "sliders", label: "Sliders", desc: "Carousel & slide components", href: "/sliders", icon: <SlidersHorizontal size={14} /> },
-  { id: "inputs", label: "Inputs", desc: "Form fields & input elements", href: "/inputs", icon: <FormInput size={14} /> }
-];
-
 export const NAV_ITEMS = {
-  brand: { name: "Rez", accentText: 'Point', accent: "#0099FF", logo: '/logo.png' },
+  brand: { name: "Rez", accentText: "Point", accent: "#0099FF", logo: "/logo.png" },
   links: [
-    { id: "projects", label: "Projects", href: "/projects" }
+    { id: "projects", label: "Projects", href: "/projects" },
+    { id: "pricing", label: "Pricing", href: "/pricing" },
   ],
-  submenu: [
-    { label: "UI Components", items: SUBMENU_ITEMS }
-  ],
+  submenu: [],
   cta: [
-    { label: "Get in Touch", href: "/contact", background: "#0099FF" },
+    { label: "Request a Quote", href: "/contact", background: "#0099FF" },
   ]
-}
+};

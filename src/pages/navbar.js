@@ -10,6 +10,8 @@ export default function NavbarPage() {
         title="RezPoint | Navbar Designs"
         description='Check out some of the navbar designs we can create for you. Custom ones can also be desinged and created to spec.'
         canonical='https://www.rezpoint.xyz/navbar'
+        noindex
+        nofollow
         openGraph={{
           url: 'https://www.rezpoint.xyz/navbar',
           title:

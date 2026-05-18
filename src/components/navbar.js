@@ -2,7 +2,6 @@ import { useEffect, useState } from "react";
 import Link from "next/link";
 import { Menu, X } from "lucide-react";
 import UIComponentsDropdown from "./UIComponentsDropdown";
-import { openContactModal } from "@/utils/contactModal";
 import Image from "next/image";
 
 export default function NavbarPrimary({ brand, menuLinks = [], dropdownItems = [], cta, navItems, onNavigate }) {
@@ -65,10 +64,6 @@ export default function NavbarPrimary({ brand, menuLinks = [], dropdownItems = [
   }, [mobileOpen]);
 
   const handleNavClick = (href, event) => {
-    if (href === "/contact") {
-      event.preventDefault();
-      openContactModal();
-    }
     setMobileOpen(false);
     onNavigate?.(event);
   };

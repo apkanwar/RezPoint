@@ -45,6 +45,8 @@ export default function InputsPage() {
                 title="RezPoint | Input Designs"
                 description='Check out some of the input designs we can create for you. Custom ones can also be desinged and created to spec.'
                 canonical='https://www.rezpoint.xyz/inputs'
+                noindex
+                nofollow
                 openGraph={{
                     url: 'https://www.rezpoint.xyz/inputs',
                     title:

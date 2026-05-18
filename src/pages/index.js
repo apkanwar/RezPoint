@@ -10,14 +10,14 @@ export default function Home() {
   return (
     <>
       <NextSeo
-        title="RezPoint | Toronto's Premier Solo UI and UX Developer"
-        description="Offering to build you the website you need for your small business and offering our range of full stack developement and design services."
+        title="RezPoint | Small Business Website Development"
+        description="RezPoint builds small-business websites, redesigns, and lead-focused pages that help you look more professional and generate more inquiries."
         canonical="https://www.rezpoint.xyz/"
         openGraph={{
           url: "https://www.rezpoint.xyz/",
-          title: "RezPoint | Toronto's Premier Solo UI and UX Developer",
+          title: "RezPoint | Small Business Website Development",
           description:
-            "Offering to build you the website you need for your small business and offering our range of full stack developement and design services",
+            "RezPoint builds small-business websites, redesigns, and lead-focused pages that help you look more professional and generate more inquiries.",
           images: [
             {
               url: "/icon.png",

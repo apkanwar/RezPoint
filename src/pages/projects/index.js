@@ -2,7 +2,6 @@ import Image from "next/image";
 import Link from "next/link";
 import { useState } from "react";
 import { projects, categories } from "@/docs/projectsContent";
-import { openContactModal } from "@/utils/contactModal";
 import { NextSeo } from "next-seo";
 
 export default function ProjectsPage() {
@@ -180,12 +179,11 @@ export default function ProjectsPage() {
           {/* CTA */}
           <div className="mt-20 text-center">
             <p className="mb-6 text-sm font-dText text-[#3a4a6b]">Have a project in mind?</p>
-            <button
-              type="button"
-              onClick={openContactModal}
+            <Link
+              href="/contact"
               className="group inline-flex items-center gap-3 rounded-full bg-eazy-main-100 px-8 py-4 text-sm font-headings font-bold tracking-[0.05em] text-artic-blue shadow-[0_12px_30px_rgba(0,153,255,0.35)] transition-all duration-300 hover:-translate-y-0.5 hover:bg-[#00c1ff] hover:shadow-[0_18px_40px_rgba(0,193,255,0.45)]"
             >
-              Let's build together
+              Let&apos;s build together
               <svg
                 width="16"
                 height="16"
@@ -197,7 +195,7 @@ export default function ProjectsPage() {
               >
                 <path d="M5 12h14M12 5l7 7-7 7" />
               </svg>
-            </button>
+            </Link>
           </div>
         </div>
       </div>
