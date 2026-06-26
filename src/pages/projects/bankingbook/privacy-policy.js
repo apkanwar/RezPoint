@@ -7,9 +7,9 @@ export default function BankingBookPP() {
             <NextSeo
                 title="RezPoint | BankingBook Privacy Policy"
                 description="Read the Privacy Policy for BankingBook, a zero-based budgeting app for web and mobile."
-                canonical="https://www.rezpoint.xyz/projects/bankingBook/privacy-policy"
+                canonical="https://www.rezpoint.xyz/projects/bankingbook/privacy-policy"
                 openGraph={{
-                    url: "https://www.rezpoint.xyz/projects/bankingBook/privacy-policy",
+                    url: "https://www.rezpoint.xyz/projects/bankingbook/privacy-policy",
                     title: "RezPoint | BankingBook Privacy Policy",
                     description: "Read the Privacy Policy for BankingBook, a zero-based budgeting app for web and mobile.",
                     images: [

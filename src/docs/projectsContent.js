@@ -7,7 +7,7 @@ export const projects = [
         docs: [
             {
                 title: "Privacy Policy",
-                path: "/projects/bankingBook/privacy-policy"
+                path: "/projects/bankingbook/privacy-policy"
             }
         ],
         description: 'BankingBook is a zero-based budgeting app for managing income, expenses, recurring bills, savings targets, and payment plans across web and mobile.',
