@@ -1,9 +1,24 @@
 export const projects = [
     {
         id: 1,
+        title: 'BankingBook',
+        category: ['Web App', 'iOS App', 'Android App'],
+        accentColor: "#2563EB",
+        docs: [
+            {
+                title: "Privacy Policy",
+                path: "/projects/bankingBook/privacy-policy"
+            }
+        ],
+        description: 'BankingBook is a zero-based budgeting app for managing income, expenses, recurring bills, savings targets, and payment plans across web and mobile.',
+        tech: ['NextJS', 'Expo', 'Supabase', 'OAuth', 'PostgreSQL'],
+        logo: '/projects/bankingBookLogo.png'
+    },
+    {
+        id: 2,
         title: 'QuestNest',
         category: ['iOS App'],
-        accentColor: "#0099FF",
+        accentColor: "#8740b2",
         link: 'https://apps.apple.com/us/app/choresquest/id6754800809',
         docs: [
             {
@@ -16,7 +31,17 @@ export const projects = [
         logo: '/projects/questnestLogo.png'
     },
     {
-        id: 2,
+        id: 3,
+        title: 'Resume Analyzer',
+        category: ['Web App'],
+        accentColor: "#D09D45",
+        link: 'https://www.resumeanalyzer.me/',
+        description: 'An AI-powered web application that allows users to securely upload resumes, automatically parse key sections and run AI-driven analysis to score resumes.',
+        tech: ['NextJS', 'OAuth', 'Google Storage', 'Google Firestore', 'GROQ'],
+        logo: '/projects/resumeanalyzerLogo.png'
+    },
+    {
+        id: 4,
         title: 'Ultimate Watchlist',
         category: ['iOS App', 'macOS App'],
         accentColor: "#8740b2",
@@ -31,18 +56,10 @@ export const projects = [
         tech: ['Swift', 'CloudKit'],
         logo: '/projects/ultimateWatchlistLogo.png'
     },
-    {
-        id: 3,
-        title: 'Resume Analyzer',
-        category: ['Web App'],
-        accentColor: "#D09D45",
-        link: 'https://www.resumeanalyzer.me/',
-        description: 'An AI-powered web application that allows users to securely upload resumes, automatically parse key sections and run AI-driven analysis to score resumes.',
-        tech: ['NextJS', 'OAuth', 'Google Storage', 'Google Firestore', 'GROQ'],
-        logo: '/projects/resumeanalyzerLogo.png'
-    }
 ];
 
-export const categories = ["All", "Web App", "iOS App", "macOS App"];
+export const categories = ["All", "Web App", "iOS App", "Android App", "macOS App"];
 
-export default { projects, categories };
+const projectsContent = { projects, categories };
+
+export default projectsContent;

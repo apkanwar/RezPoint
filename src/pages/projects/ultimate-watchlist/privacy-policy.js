@@ -34,7 +34,7 @@ export default function UltimateWatchlistPP() {
 
                     <div className="mt-8 space-y-7 text-base leading-relaxed font-dText">
                         <p>
-                            Ultimate Watchlist ("we", "our", "the app") is designed to work without creating accounts and without collecting personal data. By default, your watchlist and library are stored locally on your device. When you use the app while signed in to iCloud, it automatically syncs your library and watch progress to your personal iCloud account to keep data consistent across your devices; we do not receive or access this data.
+                            Ultimate Watchlist (&quot;we&quot;, &quot;our&quot;, &quot;the app&quot;) is designed to work without creating accounts and without collecting personal data. By default, your watchlist and library are stored locally on your device. When you use the app while signed in to iCloud, it automatically syncs your library and watch progress to your personal iCloud account to keep data consistent across your devices; we do not receive or access this data.
                         </p>
 
                         <section className="space-y-2">
