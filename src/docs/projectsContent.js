@@ -4,7 +4,7 @@ export const projects = [
         title: 'BankingBook',
         category: ['Web App', 'iOS App', 'Android App'],
         accentColor: "#2563EB",
-        link: 'https://bankingbook.com/',
+        link: 'https://bankingbook.app/',
         description: 'BankingBook is a zero-based budgeting app for managing income, expenses, recurring bills, savings targets, and payment plans across web and mobile.',
         tech: ['NextJS', 'React Native', 'Supabase', 'OAuth'],
         logo: '/projects/bankingBookLogo.png'
