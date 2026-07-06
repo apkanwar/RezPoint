@@ -51,6 +51,21 @@ export const projects = [
         tech: ['Swift', 'CloudKit'],
         logo: '/projects/ultimateWatchlistLogo.png'
     },
+    {
+        id: 5,
+        title: 'UltraCompetition',
+        category: ['iOS App'],
+        accentColor: "#F0522D",
+        docs: [
+            {
+                title: "Privacy Policy",
+                path: "/projects/ultra-competition/privacy-policy"
+            }
+        ],
+        description: 'UltraCompetition converts Apple Health activity into points for multi participant fitness competitions and leaderboards.',
+        tech: ['Swift', 'Supabase', 'Twilio'],
+        logo: '/projects/ultraCompetitionLogo.png'
+    },
 ];
 
 export const categories = ["All", "Web App", "iOS App", "Android App", "macOS App"];
