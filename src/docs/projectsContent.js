@@ -53,18 +53,18 @@ export const projects = [
     },
     {
         id: 5,
-        title: 'UltraCompetition',
+        title: 'Hotwyre',
         category: ['iOS App'],
         accentColor: "#F0522D",
         docs: [
             {
                 title: "Privacy Policy",
-                path: "/projects/ultra-competition/privacy-policy"
+                path: "/projects/hotwyre/privacy-policy"
             }
         ],
-        description: 'UltraCompetition converts Apple Health activity into points for multi participant fitness competitions and leaderboards.',
-        tech: ['Swift', 'Supabase', 'Twilio'],
-        logo: '/projects/ultraCompetitionLogo.png'
+        description: 'Hotwyre converts Apple Health activity into points for multi participant fitness competitions and leaderboards.',
+        tech: ['Swift', 'HealthKit', 'Supabase'],
+        logo: '/projects/hotwyreLogo.png'
     },
 ];
 

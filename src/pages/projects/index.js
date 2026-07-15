@@ -135,15 +135,19 @@ export default function ProjectsPage() {
                     {/* Buttons */}
                     <div className="mt-auto flex items-center justify-between border-t border-[#e6ecf5] pt-4">
                       <div className="flex flex-col gap-2">
-                        {project.docs?.map((doc) => (
-                          <Link
-                            key={doc.path}
-                            href={doc.path}
-                            className="group inline-flex items-center gap-1.5 rounded-full border border-[#d9e3f5] px-3 py-1 text-xs font-semibold text-[#3a4a6b] transition-all duration-200 hover:border-eazy-main-100 hover:text-eazy-main-100"
-                          >
-                            {doc.title}
-                          </Link>
-                        ))}
+                        {project.docs?.map((doc) => {
+                          const docHref = doc.path.includes("#") ? doc.path : `${doc.path}#top`;
+
+                          return (
+                            <Link
+                              key={doc.path}
+                              href={docHref}
+                              className="group inline-flex items-center gap-1.5 rounded-full border border-[#d9e3f5] px-3 py-1 text-xs font-semibold text-[#3a4a6b] transition-all duration-200 hover:border-eazy-main-100 hover:text-eazy-main-100"
+                            >
+                              {doc.title}
+                            </Link>
+                          );
+                        })}
                       </div>
 
                       {project.link ? (
