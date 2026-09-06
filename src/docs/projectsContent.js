@@ -66,6 +66,21 @@ export const projects = [
         tech: ['Swift', 'HealthKit', 'Supabase'],
         logo: '/projects/hotwyreLogo.png'
     },
+    {
+        id: 6,
+        title: 'DashMode',
+        category: ['iOS App'],
+        accentColor: "#0099FF",
+        docs: [
+            {
+                title: "Privacy Policy",
+                path: "/projects/dashmode/privacy-policy"
+            }
+        ],
+        description: 'DashMode turns an iPhone on a dash mount into a landscape car dashboard for Apple Music, with library browsing, voice search, and synced lyrics.',
+        tech: ['Swift', 'SwiftUI', 'MusicKit', 'Speech'],
+        logo: '/projects/dashmodeLogo.png'
+    },
 ];
 
 export const categories = ["All", "Web App", "iOS App", "Android App", "macOS App"];

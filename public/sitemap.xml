@@ -1,10 +1,11 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9" xmlns:news="http://www.google.com/schemas/sitemap-news/0.9" xmlns:xhtml="http://www.w3.org/1999/xhtml" xmlns:mobile="http://www.google.com/schemas/sitemap-mobile/1.0" xmlns:image="http://www.google.com/schemas/sitemap-image/1.1" xmlns:video="http://www.google.com/schemas/sitemap-video/1.1">
-<url><loc>https://rezpoint.xyz</loc><lastmod>2026-07-15T16:07:07.483Z</lastmod><changefreq>daily</changefreq><priority>0.7</priority></url>
-<url><loc>https://rezpoint.xyz/contact</loc><lastmod>2026-07-15T16:07:07.484Z</lastmod><changefreq>daily</changefreq><priority>0.7</priority></url>
-<url><loc>https://rezpoint.xyz/pricing</loc><lastmod>2026-07-15T16:07:07.484Z</lastmod><changefreq>daily</changefreq><priority>0.7</priority></url>
-<url><loc>https://rezpoint.xyz/projects</loc><lastmod>2026-07-15T16:07:07.484Z</lastmod><changefreq>daily</changefreq><priority>0.7</priority></url>
-<url><loc>https://rezpoint.xyz/projects/chorequest/privacy-policy</loc><lastmod>2026-07-15T16:07:07.484Z</lastmod><changefreq>daily</changefreq><priority>0.7</priority></url>
-<url><loc>https://rezpoint.xyz/projects/hotwyre/privacy-policy</loc><lastmod>2026-07-15T16:07:07.484Z</lastmod><changefreq>daily</changefreq><priority>0.7</priority></url>
-<url><loc>https://rezpoint.xyz/projects/ultimate-watchlist/privacy-policy</loc><lastmod>2026-07-15T16:07:07.484Z</lastmod><changefreq>daily</changefreq><priority>0.7</priority></url>
+<url><loc>https://rezpoint.xyz</loc><lastmod>2026-09-06T20:55:05.842Z</lastmod><changefreq>daily</changefreq><priority>0.7</priority></url>
+<url><loc>https://rezpoint.xyz/contact</loc><lastmod>2026-09-06T20:55:05.843Z</lastmod><changefreq>daily</changefreq><priority>0.7</priority></url>
+<url><loc>https://rezpoint.xyz/pricing</loc><lastmod>2026-09-06T20:55:05.843Z</lastmod><changefreq>daily</changefreq><priority>0.7</priority></url>
+<url><loc>https://rezpoint.xyz/projects</loc><lastmod>2026-09-06T20:55:05.843Z</lastmod><changefreq>daily</changefreq><priority>0.7</priority></url>
+<url><loc>https://rezpoint.xyz/projects/chorequest/privacy-policy</loc><lastmod>2026-09-06T20:55:05.843Z</lastmod><changefreq>daily</changefreq><priority>0.7</priority></url>
+<url><loc>https://rezpoint.xyz/projects/dashmode/privacy-policy</loc><lastmod>2026-09-06T20:55:05.843Z</lastmod><changefreq>daily</changefreq><priority>0.7</priority></url>
+<url><loc>https://rezpoint.xyz/projects/hotwyre/privacy-policy</loc><lastmod>2026-09-06T20:55:05.843Z</lastmod><changefreq>daily</changefreq><priority>0.7</priority></url>
+<url><loc>https://rezpoint.xyz/projects/ultimate-watchlist/privacy-policy</loc><lastmod>2026-09-06T20:55:05.843Z</lastmod><changefreq>daily</changefreq><priority>0.7</priority></url>
 </urlset>
