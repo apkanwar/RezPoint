@@ -78,7 +78,7 @@ export const projects = [
             }
         ],
         description: 'DashMode turns an iPhone on a dash mount into a landscape car dashboard for Apple Music, with library browsing, voice search, and synced lyrics.',
-        tech: ['Swift', 'SwiftUI', 'MusicKit', 'Speech'],
+        tech: ['Swift', 'MusicKit'],
         logo: '/projects/dashmodeLogo.png'
     },
 ];
