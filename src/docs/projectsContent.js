@@ -71,6 +71,7 @@ export const projects = [
         title: 'DashMode',
         category: ['iOS App'],
         accentColor: "#0099FF",
+        link: 'https://apps.apple.com/ca/app/dashmode/id6808042697',
         docs: [
             {
                 title: "Privacy Policy",
