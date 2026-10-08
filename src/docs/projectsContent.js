@@ -86,18 +86,8 @@ export const projects = [
         id: 7,
         title: 'RezPoint MCP',
         category: ['AI App'],
-        accentColor: "#0099FF",
+        accentColor: "#D946EF",
         link: 'https://mcp.rezpoint.xyz/',
-        docs: [
-            {
-                title: "Privacy Policy",
-                path: "https://mcp.rezpoint.xyz/privacy"
-            },
-            {
-                title: "Terms of Service",
-                path: "https://mcp.rezpoint.xyz/terms"
-            }
-        ],
         description: 'RezPoint MCP is a Claude connector for Apple Calendar, Reminders, Notes and Contacts. Ask Claude in plain words to add events, invite people, find free time or tick off reminders, from any device.',
         tech: ['NextJS', 'MCP', 'Supabase', 'Clerk', 'Stripe'],
         logo: '/projects/rezpointMcpLogo.png'
