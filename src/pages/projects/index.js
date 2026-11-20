@@ -171,7 +171,7 @@ export default function ProjectsPage() {
                           </svg>
                         </Link>
                       ) : (
-                        <span className="text-xs font-semibold text-[#b6c2da]">Live link coming soon</span>
+                        <span className="text-xs font-semibold text-[#b6c2da]">Coming Soon</span>
                       )}
                     </div>
                   </div>
