@@ -15,17 +15,7 @@ export const projects = [
         category: ['Web App', 'iOS App', 'Android App', 'macOS App'],
         accentColor: "#5B4FE9",
         link: 'https://mal-chingu-web.vercel.app/',
-        docs: [
-            {
-                title: "Privacy Policy",
-                path: "/projects/malchingu/privacy-policy"
-            },
-            {
-                title: "Terms of Service",
-                path: "/projects/malchingu/terms-of-service"
-            }
-        ],
-        description: "Malchingu (말친구, 'talking buddy') is a Korean study app: a word of the day with home-screen widgets, flashcards in dictionary, past and present forms, and day-by-day study guides that Claude writes from your tutor's notes through its MCP connector.",
+        description: "Malchingu is a Korean study tool and talking buddy app. Filled with Word of the Day, Home-screen Widgets, Flashcards and day-by-day study guides that Claude writes from your tutor's notes through its MCP connector.",
         tech: ['Swift', 'Kotlin', 'Vite', 'Supabase', 'OAuth', 'MCP'],
         logo: '/projects/malchinguLogo.png'
     },
