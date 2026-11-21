@@ -11,11 +11,11 @@ export const projects = [
     },
     {
         id: 8,
-        title: 'Malchingu',
+        title: 'Korimal',
         category: ['Web App', 'iOS App', 'Android App', 'macOS App'],
         accentColor: "#5B4FE9",
         link: 'https://mal-chingu-web.vercel.app/',
-        description: "Malchingu is a Korean study tool and talking buddy app. Filled with Word of the Day, Home-screen Widgets, Flashcards and day-by-day study guides that Claude writes from your tutor's notes through its MCP connector.",
+        description: "Korimal is a Korean study tool and talking buddy app. Filled with Word of the Day, Home-screen Widgets, Flashcards and day-by-day study guides that Claude writes from your tutor's notes through its MCP connector.",
         tech: ['Swift', 'Kotlin', 'Vite', 'Supabase', 'OAuth', 'MCP'],
         logo: '/projects/malchinguLogo.png'
     },
