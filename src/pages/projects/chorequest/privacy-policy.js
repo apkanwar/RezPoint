@@ -14,7 +14,7 @@ export default function ChoreQuestPP() {
                     description: 'Read the Privacy Policy for QuestNest. Beta available on the iOS App Store.',
                     images: [
                         {
-                            url: '/rezpointLogo-light.png',
+                            url: 'https://www.rezpoint.xyz/projects/questnestLogo.png',
                             width: 500,
                             height: 500,
                             alt: 'RezPoint Banner Light',

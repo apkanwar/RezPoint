@@ -150,7 +150,7 @@ export default function ContactPage() {
           description: "Tell RezPoint about your small-business website needs and request a tailored quote.",
           images: [
             {
-              url: "/icon.png",
+              url: "https://www.rezpoint.xyz/icon.png",
               width: 500,
               height: 500,
               alt: "RezPoint Banner Light",

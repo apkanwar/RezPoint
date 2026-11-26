@@ -15,7 +15,7 @@ export default function DashModePP() {
                         "Read the Privacy Policy for DashMode, an iOS car dashboard app for Apple Music.",
                     images: [
                         {
-                            url: "/projects/dashmodeLogo.png",
+                            url: "https://www.rezpoint.xyz/projects/dashmodeLogo.png",
                             width: 1024,
                             height: 1024,
                             alt: "DashMode App Icon",
