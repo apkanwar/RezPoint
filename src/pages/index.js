@@ -1,4 +1,4 @@
-import { NextSeo } from "next-seo";
+import { NextSeo, OrganizationJsonLd } from "next-seo";
 import { FEATURES, STATS, TECH, HERO_STATUS, HEADLINE } from "@/docs/homeContent";
 import Headline from "@/components/headline";
 import TechStrip from "@/components/strip";
@@ -20,7 +20,7 @@ export default function Home() {
             "RezPoint builds small-business websites, redesigns, and lead-focused pages that help you look more professional and generate more inquiries.",
           images: [
             {
-              url: "/icon.png",
+              url: "https://www.rezpoint.xyz/icon.png",
               width: 500,
               height: 500,
               alt: "RezPoint Banner Light",
@@ -29,6 +29,15 @@ export default function Home() {
           ],
           siteName: "RezPoint",
         }}
+      />
+
+      <OrganizationJsonLd
+        type="Organization"
+        id="https://www.rezpoint.xyz/#organization"
+        name="RezPoint"
+        url="https://www.rezpoint.xyz/"
+        logo="https://www.rezpoint.xyz/icon.png"
+        description="RezPoint builds small-business websites, apps and Claude connectors."
       />
 
       <main className="relative min-h-screen w-screen overflow-hidden font-dText text-[#0d1526]">

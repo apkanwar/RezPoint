@@ -21,7 +21,7 @@ export default function PricingPage() {
             "Starting pricing for small-business websites, redesigns, and growth-focused builds from RezPoint.",
           images: [
             {
-              url: "/icon.png",
+              url: "https://www.rezpoint.xyz/icon.png",
               width: 500,
               height: 500,
               alt: "RezPoint Banner Light",

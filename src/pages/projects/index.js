@@ -14,16 +14,16 @@ export default function ProjectsPage() {
     <>
       <NextSeo
         title="RezPoint | Projects"
-        description="Offering to build you the website you need for your small business and offering our range of full stack developement and design services."
-        canonical="https://www.rezpoint.xyz/"
+        description="Apps, Claude connectors and websites built by RezPoint: Korimal, RezPoint MCP, DashMode, Hotwyre, Ultimate Watchlist and more."
+        canonical="https://www.rezpoint.xyz/projects"
         openGraph={{
-          url: "https://www.rezpoint.xyz/",
-          title: "RezPoint | Toronto's Premier Solo UI and UX Developer",
+          url: "https://www.rezpoint.xyz/projects",
+          title: "RezPoint | Projects",
           description:
-            "Offering to build you the website you need for your small business and offering our range of full stack developement and design services",
+            "Apps, Claude connectors and websites built by RezPoint: Korimal, RezPoint MCP, DashMode, Hotwyre, Ultimate Watchlist and more.",
           images: [
             {
-              url: "/rezpointLogo-light.png",
+              url: "https://www.rezpoint.xyz/icon.png",
               width: 500,
               height: 500,
               alt: "RezPoint Banner Light",

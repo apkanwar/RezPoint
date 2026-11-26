@@ -15,7 +15,7 @@ export default function UltimateWatchlistPP() {
                         "Read the Privacy Policy for Ultimate Watchlist, track TV shows, movies, and anime across iOS and macOS.",
                     images: [
                         {
-                            url: '/rezpointLogo-light.png',
+                            url: 'https://www.rezpoint.xyz/projects/ultimateWatchlistLogo.png',
                             width: 500,
                             height: 500,
                             alt: 'RezPoint Banner Light',

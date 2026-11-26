@@ -15,7 +15,7 @@ export default function HotwyrePP() {
                         "Read the Privacy Policy for Hotwyre, an iOS fitness competition app powered by Apple Health.",
                     images: [
                         {
-                            url: "/projects/hotwyreLogo.png",
+                            url: "https://www.rezpoint.xyz/projects/hotwyreLogo.png",
                             width: 1024,
                             height: 1024,
                             alt: "Hotwyre App Icon",

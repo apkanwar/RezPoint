@@ -46,11 +46,15 @@ export default function App({ Component, pageProps }) {
   return (
     <>
       <DefaultSeo
+        defaultTitle="RezPoint | Small Business Website Development"
+        description="RezPoint builds small-business websites, apps and Claude connectors."
         openGraph={{
           type: 'website',
-          locale: 'en',
-          siteName: 'RezPoint'
+          locale: 'en_CA',
+          siteName: 'RezPoint',
+          images: [{ url: 'https://www.rezpoint.xyz/icon.png', width: 500, height: 500, alt: 'RezPoint' }],
         }}
+        twitter={{ cardType: 'summary' }}
       />
 
       <div id="top" className="relative min-h-screen bg-[#f5f8ff] text-[#0d1526]">
