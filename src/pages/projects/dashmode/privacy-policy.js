@@ -3,7 +3,7 @@ import Link from "next/link";
 
 export default function DashModePP() {
     return (
-        <div className="min-h-screen bg-artic-blue dark:bg-midnight-black text-custom-black dark:text-artic-blue flex flex-col gap-10 py-32">
+        <div className="bg-paper text-ink flex flex-col gap-10 py-14 md:py-20">
             <NextSeo
                 title="RezPoint | DashMode Privacy Policy"
                 description="Read the Privacy Policy for DashMode, an iOS car dashboard app for Apple Music."
@@ -28,7 +28,7 @@ export default function DashModePP() {
 
             {/* Privacy Policy */}
             <div className="mx-auto w-full max-w-5xl px-6">
-                <div className="rounded-2xl border border-custom-black/10 dark:border-artic-blue/15 bg-white/70 dark:bg-custom-black backdrop-blur-md shadow-sm px-6 sm:px-10 py-8">
+                <div className="rounded-l border border-rule bg-white px-6 sm:px-10 py-8">
                     <h1 className="text-4xl sm:text-5xl font-headings font-semibold tracking-tight text-center">DashMode Privacy Policy</h1>
                     <p className="mt-3 text-sm opacity-80 text-center font-dText">Last Updated: Sep 6, 2026</p>
 
@@ -170,10 +170,11 @@ export default function DashModePP() {
                             <h2 className="text-2xl font-headings font-semibold">Contact</h2>
                             <p>
                                 For privacy questions or requests, email:{" "}
-                                <Link className="underline underline-offset-4 hover:text-eazy-main-100" href="mailto:atinderpaulk@rezpoint.xyz">
+                                <Link className="underline underline-offset-4 hover:text-action" href="mailto:atinderpaulk@rezpoint.xyz">
                                     atinderpaulk@rezpoint.xyz
                                 </Link>
                             </p>
+                            <p>DashMode is published by RezPoint Inc., Ontario, Canada.</p>
                         </section>
                     </div>
                 </div>
