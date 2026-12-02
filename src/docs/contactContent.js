@@ -1,36 +1,37 @@
 export const CONTACT_PAGE = {
+  eyebrow: "Request a Quote",
   description:
     "Share a few details about your business, timeline, and goals. I will use this to scope the project and reply with the next steps.",
   fallbackEmail: "atinderpaulk@rezpoint.xyz",
 };
 
 export const SERVICE_OPTIONS = [
-  "New website",
-  "Website redesign",
-  "Landing page",
-  "Contact or lead form",
-  "Booking or intake system",
+  "New Website",
+  "Website Redesign",
+  "Landing Page",
+  "Contact/Lead Form",
+  "Booking/Intake System",
 ];
 
 export const BUDGET_OPTIONS = [
   "Under CA$1,500",
-  "CA$1,500 to CA$3,000",
-  "CA$3,000 to CA$5,000",
-  "CA$5,000 or more",
+  "CA$1,500-CA$3,000",
+  "CA$3,000-CA$5,000",
+  "CA$5,000+",
 ];
 
 export const TIMELINE_OPTIONS = [
   "ASAP",
-  "2 to 4 weeks",
-  "1 to 2 months",
-  "3 months or more",
+  "2-4 Weeks",
+  "1-2 Months",
+  "3+ Months",
 ];
 
 export const GOAL_OPTIONS = [
-  "Get more leads",
-  "Look more professional",
-  "Replace an old website",
-  "Improve the mobile experience",
-  "Add booking or contact",
+  "Get More Leads",
+  "Look More Professional",
+  "Replace Old Website",
+  "Improve Mobile Experience",
+  "Add Booking/Contact System",
   "Other",
 ];

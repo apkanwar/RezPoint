@@ -1,49 +1,69 @@
 /** @type {import('tailwindcss').Config} */
-// RezPoint light theme. Text and button blues pass WCAG AA on these surfaces;
-// the brighter brand blue (#0099ff) is only used for the logo mark.
-module.exports = {
-  // Light only: no dark variants are switched on.
+const withMT = require("@material-tailwind/react/utils/withMT");
+
+
+module.exports = withMT({
   darkMode: 'class',
+  safelist: [
+    'grid-cols-1',
+    'grid-cols-2',
+    'grid-cols-3',
+    'grid-cols-4',
+    'grid-cols-5',
+    'grid-cols-6',
+    'bg-plum',
+    'border-plum',
+    'hover:text-plum'
+  ],
   content: [
     './src/pages/**/*.{js,ts,jsx,tsx,mdx}',
     './src/components/**/*.{js,ts,jsx,tsx,mdx}',
-    './src/docs/**/*.{js,ts,jsx,tsx,mdx}',
+    './src/app/**/*.{js,ts,jsx,tsx,mdx}',
   ],
   theme: {
     extend: {
       colors: {
-        ink: '#0d1526',
-        body: '#3a4a6b',
-        muted: '#5b6a87',
-        paper: '#f7f8fb',
-        surface: '#ffffff',
-        rule: 'rgb(13 21 38 / 0.12)',
-        brand: '#0099ff',
-        action: { DEFAULT: '#0066cc', hover: '#0057ad', soft: '#e6f0fa' },
-        ok: { DEFAULT: '#137a46', soft: '#e5f5ec' },
-        danger: { DEFAULT: '#b42318', soft: '#fdecee' },
-        // Older names still used by the app privacy policies.
         'custom-black': '#252525',
         'midnight-black': '#1B1C1E',
+        'grey-black': '#545454',
         'artic-blue': '#F0F8FF',
+        'eazy-main': {
+          25: '#00c1ff40',
+          50: '#00c1ff80',
+          75: '#00c1ffbf',
+          90: '#00c1ffe6',
+          100: '#0099FF',
+        },
+        'plum': '#8740b2',
+        'gold': '#D09D45',
       },
       fontFamily: {
-        headings: ['var(--font-rubik)', 'system-ui', 'sans-serif'],
-        main: ['var(--font-rubik)', 'system-ui', 'sans-serif'],
-        dText: ['var(--font-public-sans)', 'system-ui', 'sans-serif'],
-        numbers: ['var(--font-public-sans)', 'system-ui', 'sans-serif'],
-        jSans: ['var(--font-public-sans)', 'system-ui', 'sans-serif'],
+        'headings': ['Rubik', 'sans-serif'],
+        'dText': ['var(--font-montserrat)', 'Montserrat', 'sans-serif'],
+        'numbers': ['Inter', 'sans-serif'],
+        'main': ['var(--font-league-spartan)', 'League Spartan', 'sans-serif'],
+        'jSans': ['Noto Sans', 'sans-serif'],
       },
-      borderRadius: {
-        s: '6px',
-        m: '10px',
-        l: '14px',
+      keyframes: {
+        fadeUp: {
+          from: { opacity: '0', transform: 'translateY(20px)' },
+          to:   { opacity: '1', transform: 'translateY(0)' },
+        },
+        fadeIn: {
+          from: { opacity: '0' },
+          to:   { opacity: '1' },
+        },
+        slideDown: {
+          from: { opacity: '0', transform: 'translateY(-100%)' },
+          to:   { opacity: '1', transform: 'translateY(0)' },
+        },
       },
-      maxWidth: {
-        page: '1120px',
-        measure: '70ch',
-      },
-    },
+      animation: {
+        'fade-up':    'fadeUp 0.6s cubic-bezier(.22,1,.36,1) both',
+        'fade-in':    'fadeIn 0.8s ease both',
+        'slide-down': 'slideDown 0.55s cubic-bezier(.22,1,.36,1) both',
+      }
+    }
   },
   plugins: [],
-}
+})

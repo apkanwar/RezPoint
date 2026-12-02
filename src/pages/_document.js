@@ -6,7 +6,7 @@ export default function Document() {
       <Head>
         <link rel="icon" href="/roundedIcon.png" />
         <link rel="apple-touch-icon" href="/roundedIcon.png" />
-        <meta name="theme-color" content="#f7f8fb" />
+        <meta name="theme-color" content="#f5f8ff" />
       </Head>
       <body>
         <Main />

@@ -2,4 +2,4 @@
 export const OPERATOR = "RezPoint Inc.";
 export const LOCATION = "Toronto, Ontario, Canada";
 export const CONTACT_EMAIL = "atinderpaulk@rezpoint.xyz";
-export const PRIVACY_UPDATED = "December 2, 2026";
+export const PRIVACY_UPDATED = "Dec 2, 2026";

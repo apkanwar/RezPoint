@@ -3,7 +3,7 @@ import { NextSeo } from "next-seo";
 import { CONTACT_EMAIL, LOCATION, OPERATOR, PRIVACY_UPDATED } from "@/docs/legal";
 
 const mail = (
-  <a href={`mailto:${CONTACT_EMAIL}`} className="text-action underline hover:text-action-hover">
+  <a href={`mailto:${CONTACT_EMAIL}`} className="underline underline-offset-4 hover:text-eazy-main-100">
     {CONTACT_EMAIL}
   </a>
 );
@@ -26,9 +26,9 @@ const SECTIONS = [
     body: (
       <p>
         This policy covers this website and the quote requests and emails you send us. Our apps have their own privacy
-        policies, linked from the <Link href="/projects" className="text-action underline hover:text-action-hover">Projects</Link> page.
+        policies, linked from the <Link href="/projects" className="underline underline-offset-4 hover:text-eazy-main-100">Projects</Link> page.
         RezPoint MCP&apos;s policy is at{" "}
-        <a href="https://mcp.rezpoint.xyz/privacy" className="text-action underline hover:text-action-hover">
+        <a href="https://mcp.rezpoint.xyz/privacy" className="underline underline-offset-4 hover:text-eazy-main-100">
           mcp.rezpoint.xyz/privacy
         </a>
         .
@@ -41,16 +41,16 @@ const SECTIONS = [
     body: (
       <>
         <p>
-          <strong className="text-ink">Quote requests.</strong> When you use the quote form, we receive your name, email
+          <strong>Quote requests.</strong> When you use the quote form, we receive your name, email
           address, business name and type of business, the services you&apos;re interested in, your rough budget,
           timeline and main goal, and, if you give them, your phone number and current website.
         </p>
         <p>
-          <strong className="text-ink">Emails.</strong> If you email us, we receive your email address and whatever you
+          <strong>Emails.</strong> If you email us, we receive your email address and whatever you
           include in your message.
         </p>
         <p>
-          <strong className="text-ink">Browsing.</strong> This website doesn&apos;t use analytics, advertising or
+          <strong>Browsing.</strong> This website doesn&apos;t use analytics, advertising or
           tracking tools, and it doesn&apos;t set cookies. Our hosting provider keeps standard server logs, such as IP
           addresses and the pages requested, to run and protect the site.
         </p>
@@ -76,15 +76,15 @@ const SECTIONS = [
     id: "recipients",
     title: "Who receives it",
     body: (
-      <ul className="list-disc space-y-2 pl-6">
+      <ul className="list-disc pl-6 space-y-1">
         <li>
-          <strong className="text-ink">Web3Forms</strong> delivers quote requests from this website to our email inbox.
+          <strong>Web3Forms</strong> delivers quote requests from this website to our email inbox.
         </li>
         <li>
-          <strong className="text-ink">Our email provider</strong> stores the messages we send and receive.
+          <strong>Our email provider</strong> stores the messages we send and receive.
         </li>
         <li>
-          <strong className="text-ink">Vercel</strong> hosts this website.
+          <strong>Vercel</strong> hosts this website.
         </li>
         <li>We may also disclose information if the law requires it.</li>
       </ul>
@@ -119,7 +119,7 @@ const SECTIONS = [
       <p>
         You can ask to see the information we hold about you, correct it, or have it deleted by emailing {mail}. We
         reply within 30 days. If you&apos;re not satisfied with our answer, you can complain to the{" "}
-        <a href="https://www.priv.gc.ca/" target="_blank" rel="noreferrer" className="text-action underline hover:text-action-hover">
+        <a href="https://www.priv.gc.ca/" target="_blank" rel="noreferrer" className="underline underline-offset-4 hover:text-eazy-main-100">
           Office of the Privacy Commissioner of Canada
           <span className="sr-only"> (opens in a new tab)</span>
         </a>
@@ -153,37 +153,23 @@ export default function PrivacyPage() {
         description="How RezPoint handles the information you send through this website's quote form and by email."
         canonical="https://www.rezpoint.xyz/privacy"
       />
-      <div className="mx-auto max-w-page px-5 pb-20 pt-14 sm:px-8 md:pt-20">
-        <h1 className="font-headings text-[clamp(2.25rem,1.7rem+2vw,3.25rem)] font-semibold leading-tight tracking-[-0.02em] text-ink">
-          Privacy Policy
-        </h1>
-        <p className="mt-2 text-muted">Last updated {PRIVACY_UPDATED}</p>
+      <div className="min-h-screen bg-artic-blue text-custom-black flex flex-col gap-10 py-32">
+        <div className="mx-auto w-full max-w-5xl px-6">
+          <div className="rounded-2xl border border-custom-black/10 bg-white/70 backdrop-blur-md shadow-sm px-6 sm:px-10 py-8">
+            <h1 className="text-4xl sm:text-5xl font-headings font-semibold tracking-tight text-center">RezPoint Privacy Policy</h1>
+            <p className="mt-3 text-sm opacity-80 text-center font-dText">Last Updated: {PRIVACY_UPDATED}</p>
 
-        <div className="mt-10 grid gap-10 md:grid-cols-[200px_minmax(0,70ch)]">
-          <nav aria-labelledby="toc-title" className="h-fit text-sm md:sticky md:top-24">
-            <h2 id="toc-title" className="font-semibold text-muted">
-              On this page
-            </h2>
-            <ol className="mt-2 space-y-1">
+            <div className="mt-8 space-y-7 text-base leading-relaxed font-dText">
               {SECTIONS.map((s) => (
-                <li key={s.id}>
-                  <a href={`#${s.id}`} className="block py-1 text-body no-underline hover:text-ink hover:underline">
+                <section key={s.id} id={s.id} aria-labelledby={`${s.id}-title`} className="space-y-2">
+                  <h2 id={`${s.id}-title`} className="text-2xl font-headings font-semibold">
                     {s.title}
-                  </a>
-                </li>
+                  </h2>
+                  {s.body}
+                </section>
               ))}
-            </ol>
-          </nav>
-          <article className="space-y-10 text-base leading-[1.7] text-body [&_p+p]:mt-3">
-            {SECTIONS.map((s) => (
-              <section key={s.id} id={s.id} aria-labelledby={`${s.id}-title`}>
-                <h2 id={`${s.id}-title`} className="mb-3 font-headings text-2xl font-semibold text-ink">
-                  {s.title}
-                </h2>
-                {s.body}
-              </section>
-            ))}
-          </article>
+            </div>
+          </div>
         </div>
       </div>
     </>

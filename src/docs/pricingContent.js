@@ -1,4 +1,6 @@
 export const PRICING_INTRO = {
+  eyebrow: "Pricing",
+  title: "Simple starting points for small-business websites.",
   description:
     "Every project is quoted around your scope, but these packages give you a clear idea of where most small-business website work starts.",
 };

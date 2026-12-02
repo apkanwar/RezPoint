@@ -1,56 +1,63 @@
+/* Fonts are self-hosted with next/font (see _app.js), so nothing loads from Google at runtime. */
+
 @tailwind base;
 @tailwind components;
 @tailwind utilities;
 
-/* Fonts are self-hosted with next/font (see _app.js), so nothing loads from Google at runtime. */
+html, body {
+    scroll-behavior: smooth;
+    height: 100%;
+    overflow-x: hidden;
+    overflow-y: auto;
+    -webkit-font-smoothing: antialiased;
+}
 
 @layer base {
-  html {
-    -webkit-text-size-adjust: 100%;
-    scroll-padding-top: 88px;
-  }
 
-  body {
-    margin: 0;
-    background: #f7f8fb;
-    color: #0d1526;
-    -webkit-font-smoothing: antialiased;
-  }
-
-  a {
-    text-underline-offset: 3px;
-  }
-
-  :focus-visible {
-    outline: 2px solid #0066cc;
-    outline-offset: 2px;
-    border-radius: 4px;
-  }
-
-  input[type="number"]::-webkit-inner-spin-button,
-  input[type="number"]::-webkit-outer-spin-button {
-    -webkit-appearance: none;
-    margin: 0;
-  }
+    input[type="number"]::-webkit-inner-spin-button,
+    input[type="number"]::-webkit-outer-spin-button {
+        -webkit-appearance: none;
+        margin: 0;
+    }
 }
 
-@media (prefers-reduced-motion: no-preference) {
-  html {
-    scroll-behavior: smooth;
-  }
-}
+@layer base {
+    @keyframes fadeUp {
+        from {
+            opacity: 0;
+            transform: translateY(20px);
+        }
 
-@media (prefers-reduced-motion: reduce) {
-  *,
-  *::before,
-  *::after {
-    animation-duration: 0.01ms !important;
-    animation-iteration-count: 1 !important;
-    transition-duration: 0.01ms !important;
-  }
+        to {
+            opacity: 1;
+            transform: translateY(0);
+        }
+    }
+
+    @keyframes fadeIn {
+        from {
+            opacity: 0;
+        }
+
+        to {
+            opacity: 1;
+        }
+    }
+
+    @keyframes slideDown {
+        from {
+            opacity: 0;
+            transform: translateY(-100%);
+        }
+
+        to {
+            opacity: 1;
+            transform: translateY(0);
+        }
+    }
 }
 
 ::selection {
-  background: rgba(0, 102, 204, 0.18);
-  color: #0d1526;
+    background: rgba(0, 153, 255, 0.2);
+    color: #0d1526;
 }

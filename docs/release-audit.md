@@ -23,8 +23,8 @@ Checklist: *Catch All Mary's* (legal, privacy, security, accessibility and relea
 
 | Status | Count |
 |---|---:|
-| PASS | 21 |
-| NEEDS ATTENTION | 2 |
+| PASS | 20 |
+| NEEDS ATTENTION | 3 |
 | N/A | 3 |
 | LEGAL REVIEW | 4 |
 | NOT VERIFIED | 3 |
@@ -42,21 +42,19 @@ Checklist: *Catch All Mary's* (legal, privacy, security, accessibility and relea
   - The unused review data.
   - The "completed projects… e-commerce storefronts" claim, rewritten to match the actual list.
 - **Pricing:** all prices and budget options state Canadian dollars ("From CA$1,000"). The tax line is left out, as the owner decided (see LR-2).
-- **Design:**
-  - A light-only refresh using the same system as RezPoint MCP.
-  - Self-hosted Rubik and Public Sans (no runtime Google Fonts; Courgette, League Spartan, Reem Kufi, Noto and Inter dropped).
-  - Removed: the pulsing dot, background glows and graph grid, frosted navbar and marquee bar, cursive accent word, entrance animations and nested card stacks.
-  - Accessible action blue #0066cc (5.6:1 with white).
-- **Accessibility:**
-  - One `<h1>` per page and correct heading order.
-  - `header`, `main` and `footer` landmarks and a skip link.
-  - `:focus-visible` outlines and a reduced-motion guard.
-  - Labelled form fields with `autocomplete`, and an always-mounted status region.
-  - `aria-pressed` filters, and the mobile menu closes on Escape and returns focus.
-- **Code health:**
-  - Removed MUI, Emotion, material-tailwind, headlessui, heroicons, react-toggle-dark-mode and react-fast-marquee, plus dead components and unused assets (including a 1.5 MB logo).
-  - Regenerated the lockfile, which was out of sync with `package.json` so `npm ci` failed. Next and React versions are unchanged.
-  - Removed the nested-scroll `html, body { height: 100% }` setup and the scroll-to-top workaround it needed.
+- **Design:** the original design is kept, by the owner's choice (a redesign was tried, then reverted). The owner asked for these changes on the home and pricing pages:
+  - The "Open for new projects" pill is removed from the home page.
+  - "leads" in the headline uses the headline font in the brand blue, instead of purple cursive.
+  - The fixed bottom bar listing services, and the glow line above it, are removed.
+  - Pricing-card checkmarks use the same spacing as the "Included in every project" card.
+- **Fonts:** Montserrat and League Spartan are self-hosted with `next/font`, so pages no longer contact Google Fonts. Headings stay in the system sans-serif, as they always rendered in production: the old Rubik `@import` was dropped by the CSS build, so Rubik never loaded.
+- **Accessibility (no visual change):**
+  - One `main` landmark on every page.
+  - The contact form's status message is announced.
+  - `aria-pressed` on the project filters.
+  - Escape closes the mobile menu and returns focus.
+  - A hidden heading fixes the projects page's heading order.
+- **Dependencies:** unchanged from production. See NA-2.
 
 ## Checklist results
 
@@ -67,28 +65,28 @@ Checklist: *Catch All Mary's* (legal, privacy, security, accessibility and relea
 | Policies | Policy reachable | PASS | Footer on every page; link under the quote form |
 | Policies | Terms for the website | N/A | No accounts or online purchases; services are contracted per project |
 | Policies | Business identification | NEEDS ATTENTION | Name, city and email are in the footer; postal address and phone are not (NA-1) |
-| Pricing | Currency stated | PASS | "From CA$…" on home and pricing; CA$ budget ranges on the form |
+| Pricing | Currency stated | PASS | "CA$1K / CA$3K / CA$5K" on the home page, "CA$1,000…" on pricing with a note that prices are in Canadian dollars, and CA$ budget ranges on the form |
 | Pricing | Tax disclosure | LEGAL REVIEW | No tax line, by the owner's decision (LR-2) |
 | Pricing | "Starting at" prices accurate | PASS | Framed as starting points with written quotes |
 | Claims | No fake reviews or testimonials | PASS | Placeholder reviews and demo pages deleted |
-| Claims | Portfolio claims accurate | PASS | Projects intro rewritten; the home page says "its own apps" and makes no client-work claim |
-| Claims | No false status or urgency | PASS | The pulsing "Open for new projects" pill is gone; the hero opens with the plain line "Website design and development · Toronto" |
-| Privacy | Collection notice at point of collection | PASS | `#form-notice` under submit, referenced by the form's `aria-describedby` |
+| Claims | Portfolio claims accurate | PASS | The projects intro now describes the actual list ("apps I've designed and built…") instead of "e-commerce storefronts" |
+| Claims | No false status or urgency | PASS | The pulsing "Open for new projects" pill is removed from the home page |
+| Privacy | Collection notice at point of collection | PASS | Notice under the Submit button names Web3Forms, rules out mailing lists and links the Privacy Policy |
 | Privacy | Data minimisation | PASS | Phone and website are optional; no analytics |
 | Privacy | Retention defined | PASS / LEGAL REVIEW | 24 months for quote requests; client records per tax law (LR-3) |
 | Privacy | Rights and complaints | PASS | Email requests within 30 days; OPC link |
 | Privacy | Cross-border | PASS | "Where it's stored" section |
 | Privacy | Processor terms (Web3Forms, email) | NOT VERIFIED | Web3Forms storage and retention not confirmed (NV-1) |
-| Privacy | Cookies / tracking | PASS | No cookies or analytics; Google Fonts removed. No banner needed |
+| Privacy | Cookies / tracking | PASS | No cookies or analytics; fonts self-hosted, so no Google requests. No banner needed |
 | Email / CASL | No marketing without consent | PASS | The form says submissions aren't added to a mailing list |
 | App policies | Operator named | PASS | QuestNest, DashMode, Hotwyre and Ultimate Watchlist now say "published by RezPoint Inc., Ontario, Canada" |
-| App policies | Content audited | LEGAL REVIEW | Restyled only; content not re-audited (LR-4) |
+| App policies | Content audited | LEGAL REVIEW | Operator line and image alt text only; content not re-audited (LR-4) |
 | Children | Audience | N/A | Business audience |
 | Payments / subscriptions / UGC / AI / app store | — | N/A | Not part of this site |
-| IP | Fonts licensed | PASS | Rubik and Public Sans, SIL OFL |
+| IP | Fonts licensed | PASS | Montserrat and League Spartan, SIL OFL |
 | IP | Project logos | NOT VERIFIED | RezPoint's own app logos; assumed owned (NV-2) |
-| Accessibility | Automated checks | PASS* | axe-core (WCAG 2.0, 2.1 and 2.2 A/AA plus best practice) at 1440px and 390px on `/`, `/projects`, `/pricing`, `/contact`, `/privacy` and two app policies. The only finding is the light-blue "Point" in the RezPoint logotype, which WCAG 1.4.3 exempts as part of a logo |
-| Accessibility | Keyboard | PASS | Scripted: mobile menu opens, Escape closes and returns focus; filter chips expose `aria-pressed` |
+| Accessibility | Automated checks | NEEDS ATTENTION | axe-core (WCAG 2.0, 2.1 and 2.2 A/AA plus best practice) at 1440px and 390px on `/`, `/pricing`, `/contact`, `/privacy`, `/projects` and an app policy. The only rule left is `color-contrast`, from the original #0099ff blue on text, the "Starting at" pills and the white-on-blue buttons (NA-3, owner's design choice) |
+| Accessibility | Keyboard | PASS | Escape closes the mobile menu and returns focus; filter chips expose `aria-pressed` |
 | Accessibility | Reflow at 320px | PASS | No horizontal scroll on any page |
 | Accessibility | Screen reader | NOT VERIFIED | Not run here (NV-3) |
 | Security | HTTPS, no secrets in client | PASS | The Web3Forms key is a public access key by design |
@@ -100,6 +98,16 @@ Checklist: *Catch All Mary's* (legal, privacy, security, accessibility and relea
 - **Status:** NEEDS ATTENTION / LEGAL REVIEW
 - **Priority:** Medium.
 - **Action:** decide whether a business address or phone is needed for the services offered (Ontario consumer rules apply to consumer contracts; most clients here are businesses) and add it to the footer if so.
+
+**NA-3. Colour contrast below WCAG AA (owner's design choice)**
+- **Status:** NEEDS ATTENTION
+- **Priority:** Medium.
+- **Evidence:**
+  - #0099ff text on #f5f8ff is 2.8:1.
+  - White on #0099ff buttons is 3.0:1.
+  - The muted grey #7a8aab is about 3.3–3.5:1.
+- **Context:** a redesign that fixed these was declined in favour of the original look.
+- **Action (if reconsidered):** a slightly deeper blue for text and buttons only (for example #0077cc) and a darker muted grey. The logo can keep #0099ff.
 
 **NA-2. Known-vulnerable dependencies**
 - **Status:** NEEDS ATTENTION
