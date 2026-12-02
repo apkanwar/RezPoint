@@ -1,28 +1,16 @@
 import Link from "next/link";
 
-function highlight(text, accentWord, cursiveWord) {
-  const tokens = [accentWord, cursiveWord].filter(Boolean);
+function highlight(text, accentWords) {
+  const tokens = accentWords.filter(Boolean);
   if (tokens.length === 0) return [text];
 
   const pattern = `(${tokens.map((t) => escapeRegExp(t)).join("|")})`;
   const parts = text.split(new RegExp(pattern, "g")).filter(Boolean);
-  return parts.map((part, idx) => {
-    if (accentWord && part === accentWord) {
-      return (
-        <span key={idx} className="text-eazy-main-100">
-          {part}
-        </span>
-      );
-    }
-    if (cursiveWord && part === cursiveWord) {
-      return (
-        <span key={idx} className="font-cursive text-[0.88em] font-normal text-[#7c5cbf]">
-          {part}
-        </span>
-      );
-    }
-    return <span key={idx}>{part}</span>;
-  });
+  return parts.map((part, idx) => (
+    <span key={idx} className={tokens.includes(part) ? "text-eazy-main-100" : undefined}>
+      {part}
+    </span>
+  ));
 }
 
 function escapeRegExp(str) {
@@ -31,8 +19,7 @@ function escapeRegExp(str) {
 
 export default function Headline({
   lines = [],
-  accentWord,
-  cursiveWord,
+  accentWords = [],
   subheading,
   primaryCta,
   secondaryCta,
@@ -48,7 +35,7 @@ export default function Headline({
               2
             )}s_both]`}
           >
-            {highlight(line, accentWord, cursiveWord)}
+            {highlight(line, accentWords)}
           </h1>
         );
       })}

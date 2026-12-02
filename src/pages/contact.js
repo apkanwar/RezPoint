@@ -82,8 +82,7 @@ export default function ContactPage() {
     if (!accessKey) {
       setFormStatus({
         type: "error",
-        message:
-          "The quote form is not configured yet. Add NEXT_PUBLIC_WEB3FORMS_ACCESS_KEY in .env.local to enable submissions.",
+        message: `The form isn't available right now. Please email ${CONTACT_PAGE.fallbackEmail} instead.`,
       });
       return;
     }
@@ -294,18 +293,20 @@ export default function ContactPage() {
                 onChange={handleChange}
               />
 
-              {formStatus.message && (
-                <div
-                  aria-live="polite"
-                  className={`rounded-2xl px-4 py-3 font-dText text-sm leading-6 ${
-                    formStatus.type === "success"
-                      ? "border border-[#16c76e]/20 bg-[#ecfff5] text-[#18794e]"
-                      : "border border-[#ef4444]/15 bg-[#fff4f4] text-[#b42318]"
-                  }`}
-                >
-                  {formStatus.message}
-                </div>
-              )}
+              {/* Always mounted so screen readers announce the result. */}
+              <div aria-live="polite">
+                {formStatus.message && (
+                  <div
+                    className={`rounded-2xl px-4 py-3 font-dText text-sm leading-6 ${
+                      formStatus.type === "success"
+                        ? "border border-[#16c76e]/20 bg-[#ecfff5] text-[#18794e]"
+                        : "border border-[#ef4444]/15 bg-[#fff4f4] text-[#b42318]"
+                    }`}
+                  >
+                    {formStatus.message}
+                  </div>
+                )}
+              </div>
 
               <button
                 type="submit"

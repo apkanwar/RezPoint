@@ -18,7 +18,7 @@ export default function UltimateWatchlistPP() {
                             url: 'https://www.rezpoint.xyz/projects/ultimateWatchlistLogo.png',
                             width: 500,
                             height: 500,
-                            alt: 'RezPoint Banner Light',
+                            alt: 'Ultimate Watchlist App Icon',
                             type: 'image/png'
                         }
                     ],
@@ -150,6 +150,7 @@ export default function UltimateWatchlistPP() {
                                     atinderpaulk@rezpoint.xyz
                                 </Link>
                             </p>
+                            <p>Ultimate Watchlist is published by RezPoint Inc., Ontario, Canada.</p>
                         </section>
                     </div>
                 </div>

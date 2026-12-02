@@ -14,10 +14,10 @@ export const SERVICE_OPTIONS = [
 ];
 
 export const BUDGET_OPTIONS = [
-  "Under $1,500",
-  "$1,500-$3,000",
-  "$3,000-$5,000",
-  "$5,000+",
+  "Under CA$1,500",
+  "CA$1,500-CA$3,000",
+  "CA$3,000-CA$5,000",
+  "CA$5,000+",
 ];
 
 export const TIMELINE_OPTIONS = [

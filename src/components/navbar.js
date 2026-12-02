@@ -1,4 +1,4 @@
-import { useEffect, useState } from "react";
+import { useEffect, useRef, useState } from "react";
 import Link from "next/link";
 import { Menu, X } from "lucide-react";
 import UIComponentsDropdown from "./UIComponentsDropdown";
@@ -6,6 +6,7 @@ import Image from "next/image";
 
 export default function NavbarPrimary({ brand, menuLinks = [], dropdownItems = [], cta, navItems, onNavigate }) {
   const [mobileOpen, setMobileOpen] = useState(false);
+  const menuButton = useRef(null);
   const navArray = Array.isArray(navItems) ? navItems : [];
   const brandItem = navArray.find((i) => i.type === "brand");
   const linksItem = navArray.find((i) => i.type === "links");
@@ -51,6 +52,19 @@ export default function NavbarPrimary({ brand, menuLinks = [], dropdownItems = [
     window.addEventListener("resize", closeOnResize);
     return () => window.removeEventListener("resize", closeOnResize);
   }, []);
+
+  // Escape closes the mobile menu and returns focus to its button.
+  useEffect(() => {
+    if (!mobileOpen) return;
+    const onKey = (e) => {
+      if (e.key === "Escape") {
+        setMobileOpen(false);
+        menuButton.current?.focus();
+      }
+    };
+    window.addEventListener("keydown", onKey);
+    return () => window.removeEventListener("keydown", onKey);
+  }, [mobileOpen]);
 
   useEffect(() => {
     if (mobileOpen) {
@@ -126,6 +140,7 @@ export default function NavbarPrimary({ brand, menuLinks = [], dropdownItems = [
         </div>
 
         <button
+          ref={menuButton}
           type="button"
           onClick={() => setMobileOpen((v) => !v)}
           className="inline-flex h-11 w-11 items-center justify-center rounded-xl border border-black/5 bg-white/90 text-[#0d1526] shadow-[0_6px_18px_rgba(0,15,60,0.08)] backdrop-blur-md transition-all hover:-translate-y-0.5 hover:shadow-[0_10px_26px_rgba(0,20,80,0.12)] focus:outline-none focus:ring-2 focus:ring-[#0099FF]/50 md:hidden"

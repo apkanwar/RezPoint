@@ -28,27 +28,15 @@ export const FEATURES = [
 ];
 
 export const STATS = [
-  { id: "starter", value: "$1K", label: "Starter websites" },
-  { id: "business", value: "$3K", label: "Business websites" },
-  { id: "growth", value: "$5K", label: "Growth builds" },
+  { id: "starter", value: "CA$1K", label: "Starter websites" },
+  { id: "business", value: "CA$3K", label: "Business websites" },
+  { id: "growth", value: "CA$5K", label: "Growth builds" },
 ];
-
-export const TECH = [
-  "Small Business Websites",
-  "Landing Pages",
-  "Website Redesigns",
-  "Lead Forms",
-  "Booking Flows",
-  "Mobile Optimization",
-  "Basic SEO Setup",
-];
-
-export const HERO_STATUS = { status: "Open for new projects", location: "Toronto, Canada", accentColor: "#16c76e" };
 
 export const HEADLINE = {
   lines: ["Websites for", "small businesses", "that bring leads."],
-  accentWord: "small businesses",
-  cursiveWord: "leads",
+  // Highlighted in the brand blue, in the same font as the rest of the title.
+  accentWords: ["small businesses", "leads"],
   subheading:
     "I help small businesses launch or redesign websites that look credible, work on every screen, and make it easier for customers to reach out for quotes and bookings.",
   primaryCta: { label: "Request a Quote", href: "/contact", icon: <ArrowRight size={16} /> },

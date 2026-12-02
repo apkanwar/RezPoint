@@ -2,9 +2,17 @@ import '@/styles/globals.css'
 import { useEffect } from 'react'
 import { useRouter } from 'next/router'
 import { DefaultSeo } from 'next-seo'
+import { League_Spartan, Montserrat } from 'next/font/google'
 import BackgroundLayers from '@/components/BackgroundLayers'
 import NavbarPrimary from '@/components/navbar'
+import SiteFooter from '@/components/footer'
 import { NAV_ITEMS } from '@/docs/homeContent'
+
+// The site's fonts, self-hosted at build time so visitors' browsers never contact Google Fonts.
+// Headings use the system sans-serif, as they always have in production (the old Rubik
+// @import was dropped by the CSS build, so Rubik never loaded).
+const montserrat = Montserrat({ subsets: ['latin'], variable: '--font-montserrat', display: 'swap' })
+const leagueSpartan = League_Spartan({ subsets: ['latin'], variable: '--font-league-spartan', display: 'swap' })
 
 export default function App({ Component, pageProps }) {
   const router = useRouter()
@@ -57,11 +65,17 @@ export default function App({ Component, pageProps }) {
         twitter={{ cardType: 'summary' }}
       />
 
-      <div id="top" className="relative min-h-screen bg-[#f5f8ff] text-[#0d1526]">
+      <div
+        id="top"
+        className={`${montserrat.variable} ${leagueSpartan.variable} relative min-h-screen bg-[#f5f8ff] text-[#0d1526]`}
+      >
         <BackgroundLayers />
         <NavbarPrimary navItems={NAV_ITEMS} />
         <div className="relative z-10">
-          <Component {...pageProps} />
+          <main id="content">
+            <Component {...pageProps} />
+          </main>
+          <SiteFooter />
         </div>
       </div>
     </>

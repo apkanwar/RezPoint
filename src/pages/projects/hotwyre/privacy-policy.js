@@ -165,6 +165,7 @@ export default function HotwyrePP() {
                                     atinderpaulk@rezpoint.xyz
                                 </Link>
                             </p>
+                            <p>Hotwyre is published by RezPoint Inc., Ontario, Canada.</p>
                         </section>
                     </div>
                 </div>

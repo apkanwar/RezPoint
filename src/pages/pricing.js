@@ -12,7 +12,7 @@ export default function PricingPage() {
     <>
       <NextSeo
         title="RezPoint | Website Pricing for Small Businesses"
-        description="Starting pricing for small-business websites, redesigns, and growth-focused builds from RezPoint."
+        description="Starting pricing in Canadian dollars for small-business websites, redesigns, and growth-focused builds from RezPoint."
         canonical="https://www.rezpoint.xyz/pricing"
         openGraph={{
           url: "https://www.rezpoint.xyz/pricing",
@@ -68,13 +68,13 @@ export default function PricingPage() {
                   </p>
                 </div>
 
-                <ul className="mt-1 grid auto-rows-[64px] gap-3">
+                <ul className="mt-1 grid flex-1 content-start gap-3">
                   {tier.deliverables.map((item) => (
                     <li
                       key={item}
-                      className="flex h-full items-start gap-3 font-dText text-sm leading-6 text-[#3a4a6b]"
+                      className="flex items-start gap-3 font-dText text-sm leading-6 text-[#3a4a6b]"
                     >
-                      <span className="mt-1 flex h-5 w-5 flex-shrink-0 items-center justify-center rounded-full bg-[#e8f7ec] text-[#16c76e]">
+                      <span className="mt-0.5 flex h-5 w-5 flex-shrink-0 items-center justify-center rounded-full bg-[#e8f7ec] text-[#16c76e]">
                         <Check size={12} strokeWidth={3} />
                       </span>
                       <span>{item}</span>

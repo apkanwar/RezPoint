@@ -9,7 +9,7 @@ export const PRICING_TIERS = [
   {
     id: "starter",
     name: "Starter Website",
-    price: "$1,000",
+    price: "CA$1,000",
     bestFor: "Best for new or very small businesses that need a clean online presence fast.",
     deliverables: [
       "A focused brochure-style website",
@@ -21,7 +21,7 @@ export const PRICING_TIERS = [
   {
     id: "business",
     name: "Business Website",
-    price: "$3,000",
+    price: "CA$3,000",
     bestFor: "Best for established small businesses that need more pages, a redesign, or stronger conversion flow.",
     deliverables: [
       "Multi-page website or full redesign",
@@ -33,7 +33,7 @@ export const PRICING_TIERS = [
   {
     id: "growth",
     name: "Growth Website",
-    price: "$5,000",
+    price: "CA$5,000",
     bestFor: "Best for businesses that need advanced forms, intake, booking, or a more tailored customer journey.",
     deliverables: [
       "Custom website experience with advanced layout needs",

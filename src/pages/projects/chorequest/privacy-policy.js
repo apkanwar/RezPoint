@@ -17,7 +17,7 @@ export default function ChoreQuestPP() {
                             url: 'https://www.rezpoint.xyz/projects/questnestLogo.png',
                             width: 500,
                             height: 500,
-                            alt: 'RezPoint Banner Light',
+                            alt: 'QuestNest App Icon',
                             type: 'image/png'
                         }
                     ],
@@ -147,6 +147,7 @@ export default function ChoreQuestPP() {
                                     atinderpaulk@rezpoint.xyz
                                 </Link>
                             </p>
+                            <p>QuestNest is published by RezPoint Inc., Ontario, Canada.</p>
                         </section>
                     </div>
                 </div>

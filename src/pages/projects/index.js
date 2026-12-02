@@ -44,8 +44,8 @@ export default function ProjectsPage() {
               </span>
             </h1>
             <p className="mt-4 text-lg leading-7">
-              A curated selection of completed projects, from SaaS platforms and dashboards to e-commerce storefronts and
-              mobile apps.
+              A selection of apps I&apos;ve designed and built, from budgeting and language-learning apps to Claude
+              connectors and iPhone utilities.
             </p>
           </div>
 
@@ -56,6 +56,8 @@ export default function ProjectsPage() {
               return (
                 <button
                   key={cat}
+                  type="button"
+                  aria-pressed={isActive}
                   onClick={() => setActiveCategory(cat)}
                   className={`rounded-full border px-4 py-2 text-sm font-semibold tracking-[0.02em] transition-all duration-200 ${isActive
                     ? "border-eazy-main-100 bg-eazy-main-100 text-white shadow-[0_10px_28px_rgba(0,153,255,0.25)]"
@@ -68,6 +70,7 @@ export default function ProjectsPage() {
             })}
           </div>
 
+          <h2 className="sr-only">Project list</h2>
           <div className="grid grid-cols-1 gap-6 md:grid-cols-2 lg:grid-cols-3">
             {filtered.map((project) => {
               const isHovered = hoveredId === project.id;

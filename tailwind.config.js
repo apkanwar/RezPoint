@@ -39,11 +39,10 @@ module.exports = withMT({
       },
       fontFamily: {
         'headings': ['Rubik', 'sans-serif'],
-        'dText': ['Montserrat', 'sans-serif'],
+        'dText': ['var(--font-montserrat)', 'Montserrat', 'sans-serif'],
         'numbers': ['Inter', 'sans-serif'],
-        'main': ['League Spartan', 'sans-serif'],
+        'main': ['var(--font-league-spartan)', 'League Spartan', 'sans-serif'],
         'jSans': ['Noto Sans', 'sans-serif'],
-        'cursive': ['Courgette', 'cursive']
       },
       keyframes: {
         fadeUp: {

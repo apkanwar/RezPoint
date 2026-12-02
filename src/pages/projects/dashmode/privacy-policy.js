@@ -174,6 +174,7 @@ export default function DashModePP() {
                                     atinderpaulk@rezpoint.xyz
                                 </Link>
                             </p>
+                            <p>DashMode is published by RezPoint Inc., Ontario, Canada.</p>
                         </section>
                     </div>
                 </div>
