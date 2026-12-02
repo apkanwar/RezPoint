@@ -23,8 +23,8 @@ Checklist: *Catch All Mary's* (legal, privacy, security, accessibility and relea
 
 | Status | Count |
 |---|---:|
-| PASS | 20 |
-| NEEDS ATTENTION | 3 |
+| PASS | 19 |
+| NEEDS ATTENTION | 4 |
 | N/A | 3 |
 | LEGAL REVIEW | 4 |
 | NOT VERIFIED | 3 |
@@ -54,7 +54,13 @@ Checklist: *Catch All Mary's* (legal, privacy, security, accessibility and relea
   - `aria-pressed` on the project filters.
   - Escape closes the mobile menu and returns focus.
   - A hidden heading fixes the projects page's heading order.
-- **Dependencies:** unchanged from production. See NA-2.
+- **Layout:** the footer is one line, "© RezPoint Inc." on the left and "Privacy Policy" on the right. The home page fits on one screen with the footer on large screens (checked at 1280×800 up to 1920×1080).
+- **Removed by the owner:** the "Prices are in Canadian dollars…" note on the pricing page and the Web3Forms notice under the quote form. Prices still show CA$, and the Privacy Policy covers the form (see NA-4).
+- **Dependencies (security):**
+  - `next` 16.0.10 → 16.5.0 clears the critical advisories.
+  - `postcss` 8.4.23 → 8.5.34 and `sharp` 0.33.5 → 0.35.6.
+  - Removed the unused `react-toggle-dark-mode`, which pulled in React Native's bundler and a vulnerable `image-size`.
+  - Only the `eslint-config-next` 14 lint tooling still has advisories (NA-2).
 
 ## Checklist results
 
@@ -62,23 +68,23 @@ Checklist: *Catch All Mary's* (legal, privacy, security, accessibility and relea
 |---|---|---|---|
 | Applicability | Operator, market, audience identified | PASS | See Product context |
 | Policies | Privacy policy for the site | PASS | `src/pages/privacy.js` |
-| Policies | Policy reachable | PASS | Footer on every page; link under the quote form |
+| Policies | Policy reachable | PASS | "Privacy Policy" in the footer on every page |
 | Policies | Terms for the website | N/A | No accounts or online purchases; services are contracted per project |
-| Policies | Business identification | NEEDS ATTENTION | Name, city and email are in the footer; postal address and phone are not (NA-1) |
-| Pricing | Currency stated | PASS | "CA$1K / CA$3K / CA$5K" on the home page, "CA$1,000…" on pricing with a note that prices are in Canadian dollars, and CA$ budget ranges on the form |
+| Policies | Business identification | NEEDS ATTENTION | "© RezPoint Inc." in the footer; city, province and email in the Privacy Policy. Postal address and phone are not shown (NA-1) |
+| Pricing | Currency stated | PASS | "CA$1K / CA$3K / CA$5K" on the home page, "CA$1,000…" on pricing, and CA$ budget ranges on the form |
 | Pricing | Tax disclosure | LEGAL REVIEW | No tax line, by the owner's decision (LR-2) |
 | Pricing | "Starting at" prices accurate | PASS | Framed as starting points with written quotes |
 | Claims | No fake reviews or testimonials | PASS | Placeholder reviews and demo pages deleted |
 | Claims | Portfolio claims accurate | PASS | The projects intro now describes the actual list ("apps I've designed and built…") instead of "e-commerce storefronts" |
 | Claims | No false status or urgency | PASS | The pulsing "Open for new projects" pill is removed from the home page |
-| Privacy | Collection notice at point of collection | PASS | Notice under the Submit button names Web3Forms, rules out mailing lists and links the Privacy Policy |
+| Privacy | Collection notice at point of collection | NEEDS ATTENTION | The owner removed the notice under the form. The Privacy Policy (footer) explains the form's purposes, Web3Forms and retention (NA-4) |
 | Privacy | Data minimisation | PASS | Phone and website are optional; no analytics |
 | Privacy | Retention defined | PASS / LEGAL REVIEW | 24 months for quote requests; client records per tax law (LR-3) |
 | Privacy | Rights and complaints | PASS | Email requests within 30 days; OPC link |
 | Privacy | Cross-border | PASS | "Where it's stored" section |
 | Privacy | Processor terms (Web3Forms, email) | NOT VERIFIED | Web3Forms storage and retention not confirmed (NV-1) |
 | Privacy | Cookies / tracking | PASS | No cookies or analytics; fonts self-hosted, so no Google requests. No banner needed |
-| Email / CASL | No marketing without consent | PASS | The form says submissions aren't added to a mailing list |
+| Email / CASL | No marketing without consent | PASS | No marketing email is sent; the Privacy Policy says form submissions aren't added to a mailing list |
 | App policies | Operator named | PASS | QuestNest, DashMode, Hotwyre and Ultimate Watchlist now say "published by RezPoint Inc., Ontario, Canada" |
 | App policies | Content audited | LEGAL REVIEW | Operator line and image alt text only; content not re-audited (LR-4) |
 | Children | Audience | N/A | Business audience |
@@ -90,7 +96,7 @@ Checklist: *Catch All Mary's* (legal, privacy, security, accessibility and relea
 | Accessibility | Reflow at 320px | PASS | No horizontal scroll on any page |
 | Accessibility | Screen reader | NOT VERIFIED | Not run here (NV-3) |
 | Security | HTTPS, no secrets in client | PASS | The Web3Forms key is a public access key by design |
-| Security | Vulnerable dependencies | NEEDS ATTENTION | `npm audit --omit=dev`: 2 critical, 15 high, mostly in the build toolchain and `next` (NA-2, pre-existing) |
+| Security | Vulnerable dependencies | NEEDS ATTENTION | `npm audit --omit=dev`: 0 critical. The remaining 3 high and 1 moderate are all in the `eslint-config-next` 14 lint tooling, which isn't deployed (NA-2) |
 
 ## Detailed findings (not PASS)
 
@@ -111,9 +117,20 @@ Checklist: *Catch All Mary's* (legal, privacy, security, accessibility and relea
 
 **NA-2. Known-vulnerable dependencies**
 - **Status:** NEEDS ATTENTION
-- **Priority:** High (pre-existing).
-- **Evidence:** advisories in `next` (critical), `eslint-config-next` 14 (paired with Next 16), `postcss`, `sharp` and others.
-- **Action:** upgrade `next`, align `eslint-config-next` with it, and move build tools to `devDependencies`, in a separate change.
+- **Priority:** Low (was High).
+- **Fixed in this branch:**
+  - `next` 16.0.10 → 16.5.0: cache poisoning, draft-mode leaks and image optimizer issues (the critical advisories).
+  - `postcss` 8.4.23 → 8.5.34.
+  - `sharp` 0.33.5 → 0.35.6: the librsvg advisory.
+  - Removed the unused `react-toggle-dark-mode`, which carried the vulnerable `image-size` through React Native's bundler.
+- **Remaining:** `eslint-config-next` 14 and its `@next/eslint-plugin-next`, `glob` and `minimatch`. These are lint tooling only and aren't part of the deployed site.
+- **Action:** move to `eslint-config-next` 16 with ESLint 9 (flat config), and move build tools to `devDependencies`.
+
+**NA-4. No notice at the point of collection on the quote form (owner's choice)**
+- **Status:** NEEDS ATTENTION / LEGAL REVIEW
+- **Priority:** Low.
+- **Context:** PIPEDA expects the purposes to be identified at or before collection. The owner removed the short notice under the form. The Privacy Policy, linked from the footer on every page, covers the form, Web3Forms, retention and rights.
+- **Action (optional):** a one-line "See our Privacy Policy" link near the Submit button would meet this with minimal text.
 
 **LR-1.** Confirm the privacy policy's description of the email provider and Web3Forms (name the email provider if you prefer).
 

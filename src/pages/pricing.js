@@ -112,10 +112,6 @@ export default function PricingPage() {
               </ul>
             </div>
           </section>
-
-          <p className="mt-8 text-center font-dText text-sm text-[#3a4a6b]">
-            Prices are in Canadian dollars. Every project gets a written quote before work begins.
-          </p>
         </div>
       </div>
     </>

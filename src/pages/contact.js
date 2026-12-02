@@ -315,14 +315,6 @@ export default function ContactPage() {
               >
                 {isSubmitting ? "Sending Quote Request..." : "Submit Quote Request"}
               </button>
-              <p className="-mt-3 font-dText text-xs leading-5 text-[#3a4a6b]">
-                Your answers are sent to our inbox through Web3Forms, a form delivery service. We use them only to reply
-                to your request and prepare a quote, and we don&apos;t add you to any mailing list. See our{" "}
-                <Link href="/privacy" className="underline underline-offset-4 hover:text-eazy-main-100">
-                  Privacy Policy
-                </Link>
-                .
-              </p>
             </form>
           </section>
 

@@ -38,9 +38,9 @@ export default function Home() {
         description="RezPoint builds small-business websites, apps and Claude connectors."
       />
 
-      <div className="relative min-h-screen w-screen overflow-hidden font-dText text-[#0d1526]">
+      <div className="relative w-screen overflow-hidden font-dText text-[#0d1526]">
 
-        <section className="relative z-10 mx-auto grid max-w-[1400px] grid-cols-1 items-center gap-10 px-6 pb-24 pt-[110px] md:grid-cols-2 md:px-14 min-h-[calc(100vh-66px)]">
+        <section className="relative z-10 mx-auto grid max-w-[1400px] grid-cols-1 items-center gap-10 px-6 pb-12 pt-[110px] md:grid-cols-2 md:px-14 min-h-[calc(100vh-56px)]">
           <div className="flex flex-col items-start">
             <Headline
               lines={HEADLINE.lines}
